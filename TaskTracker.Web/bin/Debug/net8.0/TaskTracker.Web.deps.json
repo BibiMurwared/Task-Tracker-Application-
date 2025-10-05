@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "TaskTracker.Web/1.0.0": {
+        "runtime": {
+          "TaskTracker.Web.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "TaskTracker.Web/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
