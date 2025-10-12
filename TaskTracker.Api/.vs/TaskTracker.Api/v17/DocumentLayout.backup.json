@@ -3,16 +3,16 @@
   "WorkspaceRootPath": "C:\\GitHub\\SENG2020A02\\TaskTracker.Api\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{9190FE77-4E9E-45C0-8C9E-F53737846080}|TaskTracker.Api.csproj|c:\\github\\seng2020a02\\tasktracker.api\\models\\taskitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9190FE77-4E9E-45C0-8C9E-F53737846080}|TaskTracker.Api.csproj|solutionrelative:models\\taskitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{9190FE77-4E9E-45C0-8C9E-F53737846080}|TaskTracker.Api.csproj|c:\\github\\seng2020a02\\tasktracker.api\\services\\itaskrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9190FE77-4E9E-45C0-8C9E-F53737846080}|TaskTracker.Api.csproj|solutionrelative:services\\itaskrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{9190FE77-4E9E-45C0-8C9E-F53737846080}|TaskTracker.Api.csproj|c:\\github\\seng2020a02\\tasktracker.api\\services\\inmemorytaskrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{9190FE77-4E9E-45C0-8C9E-F53737846080}|TaskTracker.Api.csproj|solutionrelative:services\\inmemorytaskrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{9190FE77-4E9E-45C0-8C9E-F53737846080}|TaskTracker.Api.csproj|c:\\github\\seng2020a02\\tasktracker.api\\services\\itaskrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9190FE77-4E9E-45C0-8C9E-F53737846080}|TaskTracker.Api.csproj|solutionrelative:services\\itaskrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{9190FE77-4E9E-45C0-8C9E-F53737846080}|TaskTracker.Api.csproj|c:\\github\\seng2020a02\\tasktracker.api\\models\\taskitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9190FE77-4E9E-45C0-8C9E-F53737846080}|TaskTracker.Api.csproj|solutionrelative:models\\taskitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -22,7 +22,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Document",
@@ -32,27 +32,27 @@
               "RelativeDocumentMoniker": "Services\\InMemoryTaskRepository.cs",
               "ToolTip": "C:\\GitHub\\SENG2020A02\\TaskTracker.Api\\Services\\InMemoryTaskRepository.cs",
               "RelativeToolTip": "Services\\InMemoryTaskRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAE0AAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAADQAAAApAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-11T02:55:50.792Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 0,
               "Title": "ITaskRepository.cs",
               "DocumentMoniker": "C:\\GitHub\\SENG2020A02\\TaskTracker.Api\\Services\\ITaskRepository.cs",
               "RelativeDocumentMoniker": "Services\\ITaskRepository.cs",
               "ToolTip": "C:\\GitHub\\SENG2020A02\\TaskTracker.Api\\Services\\ITaskRepository.cs",
               "RelativeToolTip": "Services\\ITaskRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC4AAABBAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAaAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-11T02:55:22.527Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 2,
               "Title": "TaskItem.cs",
               "DocumentMoniker": "C:\\GitHub\\SENG2020A02\\TaskTracker.Api\\Models\\TaskItem.cs",
               "RelativeDocumentMoniker": "Models\\TaskItem.cs",
