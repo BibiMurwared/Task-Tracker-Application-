@@ -1,9 +1,8 @@
 ﻿using System.Collections.Generic;
 using System.Linq;
 using TaskTracker.Api.Models;
-using TaskTracker.Api.Services.TaskTracker.Services;
 
-namespace TaskTracker.Api.Services
+namespace TaskTracker.Services
 {
     /// <summary>
     /// Provides an in-memory implementation of the <see cref="ITaskRepository"/> interface.
