@@ -1,44 +1,54 @@
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.RazorPages;
+using System.Net.Http.Json;
+using TaskTracker.Api.Models;
 
 namespace TaskTracker.Web.Pages;
 
 public class IndexModel : PageModel
 {
     private readonly ILogger<IndexModel> _logger;
-    public string ServerMessage { get; set; } = string.Empty; //Property accessible in index.cshtml
+    private readonly HttpClient _http;
 
-    public IndexModel(ILogger<IndexModel> logger)
+    public List<TaskItem> Tasks { get; set; } = new();
+    [BindProperty]
+    public string? NewTaskTitle { get; set; }
+
+    public IndexModel(ILogger<IndexModel> logger, IHttpClientFactory factory)
     {
         _logger = logger;
+        _http = factory.CreateClient("TaskApi");
     }
-    /// <summary>
-    /// Handles GET requests to the page.
-    /// </summary>
 
-    public void OnGet()
+    /// <summary>
+    /// Handles GET requests to the page. Loads all tasks
+    /// </summary>
+    public async Task OnGetAsync()
     {
-        ServerMessage = "Welcome to TaskTracker Web!";
+        _logger.LogInformation("Loading tasks from API");
+        Tasks = await _http.GetFromJsonAsync<List<TaskItem>>("api/tasks") ?? new List<TaskItem>();
+        _logger.LogInformation("Loaded {Count} tasks", Tasks.Count);   
+    }
+
+    /// <summary>
+    /// Handles POST requests to the page. Creates a new task
+    /// </summary>
+    public async Task<IActionResult> OnPostAsync()
+    {
+       if(!string.IsNullOrWhiteSpace(NewTaskTitle)) {
+        _logger.LogInformation("Creating new task with title: {Title}", NewTaskTitle);
+       await _http.PostAsJsonAsync("api/tasks", new TaskItem { Title = NewTaskTitle });
+       }
+       return RedirectToPage();
     }
     /// <summary>
-    /// Handles POST requests to the page.
+    /// Deletes a task by its id
     /// </summary>
-    /// <param name="userInput">Input submitted by the user from the form</param>
-    /// <returns>Redirects back to the page with a server message</returns>
-    public IActionResult OnPost(string userInput)
+    /// <param name="id">The unique identifier of the task to delete</param>
+    public async Task<IActionResult> OnPostDeleteAsync(int id)
     {
-        ServerMessage = $"You submitted: {userInput}";
-        _logger.LogInformation("User submitted: {UserInput}", userInput);
-        return Page();
-    }
-    /// <summary>
-    /// Handles DELETE requests to the page using a place holder for now
-    /// </summary>
-    /// <param name="id">ID of the task to delete</param>
-    /// <returns>JSON result indicating success</returns>
-    public IActionResult OnDelete(int id) {
-        //Placeholder for delete logic
-        _logger.LogInformation("Delete request for task ID: {Id}", id);
-        return new JsonResult(new { success = true, message = $"Task with ID {id} deleted." });
+        _logger.LogInformation("Deleting task with id: {Id}", id);
+        await _http.DeleteAsync($"api/tasks/{id}");
+        return RedirectToPage();
     }
 }
