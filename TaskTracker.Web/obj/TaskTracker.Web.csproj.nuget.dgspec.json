@@ -1,23 +1,23 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\picha\\Desktop\\group-project-azure-devops-set-year-2-any-speed-run\\TaskTracker.Web\\TaskTracker.Web.csproj": {}
+    "C:\\Users\\josia\\OneDrive\\Desktop\\tempSource\\group-project-azure-devops-set-year-2-any-speed-run\\TaskTracker.Web\\TaskTracker.Web.csproj": {}
   },
   "projects": {
-    "C:\\Users\\picha\\Desktop\\group-project-azure-devops-set-year-2-any-speed-run\\TaskTracker.Web\\TaskTracker.Web.csproj": {
+    "C:\\Users\\josia\\OneDrive\\Desktop\\tempSource\\group-project-azure-devops-set-year-2-any-speed-run\\TaskTracker.Api\\TaskTracker.Api.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\picha\\Desktop\\group-project-azure-devops-set-year-2-any-speed-run\\TaskTracker.Web\\TaskTracker.Web.csproj",
-        "projectName": "TaskTracker.Web",
-        "projectPath": "C:\\Users\\picha\\Desktop\\group-project-azure-devops-set-year-2-any-speed-run\\TaskTracker.Web\\TaskTracker.Web.csproj",
-        "packagesPath": "C:\\Users\\picha\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\picha\\Desktop\\group-project-azure-devops-set-year-2-any-speed-run\\TaskTracker.Web\\obj\\",
+        "projectUniqueName": "C:\\Users\\josia\\OneDrive\\Desktop\\tempSource\\group-project-azure-devops-set-year-2-any-speed-run\\TaskTracker.Api\\TaskTracker.Api.csproj",
+        "projectName": "TaskTracker.Api",
+        "projectPath": "C:\\Users\\josia\\OneDrive\\Desktop\\tempSource\\group-project-azure-devops-set-year-2-any-speed-run\\TaskTracker.Api\\TaskTracker.Api.csproj",
+        "packagesPath": "C:\\Users\\josia\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\josia\\OneDrive\\Desktop\\tempSource\\group-project-azure-devops-set-year-2-any-speed-run\\TaskTracker.Api\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\picha\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\josia\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -44,7 +44,85 @@
           "auditLevel": "low",
           "auditMode": "direct"
         },
-        "SdkAnalysisLevel": "9.0.200"
+        "SdkAnalysisLevel": "9.0.100"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Swashbuckle.AspNetCore": {
+              "target": "Package",
+              "version": "[6.6.2, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.AspNetCore.App": {
+              "privateAssets": "none"
+            },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.102/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\josia\\OneDrive\\Desktop\\tempSource\\group-project-azure-devops-set-year-2-any-speed-run\\TaskTracker.Web\\TaskTracker.Web.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\josia\\OneDrive\\Desktop\\tempSource\\group-project-azure-devops-set-year-2-any-speed-run\\TaskTracker.Web\\TaskTracker.Web.csproj",
+        "projectName": "TaskTracker.Web",
+        "projectPath": "C:\\Users\\josia\\OneDrive\\Desktop\\tempSource\\group-project-azure-devops-set-year-2-any-speed-run\\TaskTracker.Web\\TaskTracker.Web.csproj",
+        "packagesPath": "C:\\Users\\josia\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\josia\\OneDrive\\Desktop\\tempSource\\group-project-azure-devops-set-year-2-any-speed-run\\TaskTracker.Web\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\josia\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "C:\\Users\\josia\\OneDrive\\Desktop\\tempSource\\group-project-azure-devops-set-year-2-any-speed-run\\TaskTracker.Api\\TaskTracker.Api.csproj": {
+                "projectPath": "C:\\Users\\josia\\OneDrive\\Desktop\\tempSource\\group-project-azure-devops-set-year-2-any-speed-run\\TaskTracker.Api\\TaskTracker.Api.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.100"
       },
       "frameworks": {
         "net8.0": {
@@ -68,7 +146,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.200/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.102/PortableRuntimeIdentifierGraph.json"
         }
       }
     }

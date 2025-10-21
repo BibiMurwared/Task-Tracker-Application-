@@ -10,6 +10,13 @@ namespace TaskTracker.Web
         {
             var builder = WebApplication.CreateBuilder(args);
 
+            var apiBaseUrl = builder.Configuration["ApiSettings:BaseUrl"];
+
+            //Registers HttpClient
+            builder.Services.AddHttpClient("TaskApi", client =>
+            {
+                client.BaseAddress = new Uri(apiBaseUrl!);
+            });
             //Only razor pages
             builder.Services.AddRazorPages();
 

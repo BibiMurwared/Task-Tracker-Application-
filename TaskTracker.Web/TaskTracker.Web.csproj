@@ -6,4 +6,8 @@
     <ImplicitUsings>enable</ImplicitUsings>
   </PropertyGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\TaskTracker.Api\TaskTracker.Api.csproj" />
+  </ItemGroup>
+
 </Project>

@@ -27,7 +27,7 @@ public class IndexModel : PageModel
     {
         _logger.LogInformation("Loading tasks from API");
         Tasks = await _http.GetFromJsonAsync<List<TaskItem>>("api/tasks") ?? new List<TaskItem>();
-        _logger.LogInformation("Loaded {Count} tasks", Tasks.Count);   
+        _logger.LogInformation("Loaded {Count} tasks", Tasks.Count);
     }
 
     /// <summary>
@@ -35,11 +35,12 @@ public class IndexModel : PageModel
     /// </summary>
     public async Task<IActionResult> OnPostAsync()
     {
-       if(!string.IsNullOrWhiteSpace(NewTaskTitle)) {
-        _logger.LogInformation("Creating new task with title: {Title}", NewTaskTitle);
-       await _http.PostAsJsonAsync("api/tasks", new TaskItem { Title = NewTaskTitle });
-       }
-       return RedirectToPage();
+        if (!string.IsNullOrWhiteSpace(NewTaskTitle))
+        {
+            _logger.LogInformation("Creating new task with title: {Title}", NewTaskTitle);
+            await _http.PostAsJsonAsync("api/tasks", new TaskItem { Title = NewTaskTitle });
+        }
+        return RedirectToPage();
     }
     /// <summary>
     /// Deletes a task by its id
