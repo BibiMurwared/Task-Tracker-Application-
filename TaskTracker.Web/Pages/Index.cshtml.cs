@@ -1,55 +1,264 @@
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.RazorPages;
 using System.Net.Http.Json;
+using System.Text.Json;
 using TaskTracker.Api.Models;
 
-namespace TaskTracker.Web.Pages;
-
-public class IndexModel : PageModel
+namespace TaskTracker.Web.Pages
 {
-    private readonly ILogger<IndexModel> _logger;
-    private readonly HttpClient _http;
-
-    public List<TaskItem> Tasks { get; set; } = new();
-    [BindProperty]
-    public string? NewTaskTitle { get; set; }
-
-    public IndexModel(ILogger<IndexModel> logger, IHttpClientFactory factory)
+    public class IndexModel : PageModel
     {
-        _logger = logger;
-        _http = factory.CreateClient("TaskApi");
-    }
+        private readonly ILogger<IndexModel> _logger;
+        private readonly HttpClient _http;
 
-    /// <summary>
-    /// Handles GET requests to the page. Loads all tasks
-    /// </summary>
-    public async Task OnGetAsync()
-    {
-        _logger.LogInformation("Loading tasks from API");
-        Tasks = await _http.GetFromJsonAsync<List<TaskItem>>("api/tasks") ?? new List<TaskItem>();
-        _logger.LogInformation("Loaded {Count} tasks", Tasks.Count);
-    }
+        //these variables connect the web page form with backend data
+        public List<TaskItem> Tasks { get; set; } = new();
+        public List<TaskItem> SearchResults { get; set; } = new();
 
-    /// <summary>
-    /// Handles POST requests to the page. Creates a new task
-    /// </summary>
-    public async Task<IActionResult> OnPostAsync()
-    {
-        if (!string.IsNullOrWhiteSpace(NewTaskTitle))
+        //Properties for creating anew task
+        [BindProperty] public string? NewTaskTitle { get; set; }
+        [BindProperty] public string? NewDescription { get; set; }
+        [BindProperty] public string? NewAssignee { get; set; }
+        [BindProperty] public string? NewPriority { get; set; }
+        [BindProperty] public bool NewIsCompleted { get; set; }
+
+        //Properties for updating a task
+        [BindProperty] public int? UpdateTaskId { get; set; }
+        [BindProperty] public TaskItem? TaskToUpdate { get; set; }
+
+        //Properties for managing assignee and priority
+        [BindProperty] public string? NewAssigneeName { get; set; }
+        [BindProperty] public string? NewPriorityValue { get; set; }
+
+        //search filters
+        [BindProperty(SupportsGet = true)] public string? SearchAssignee { get; set; }
+
+        /// <summary>
+        /// This runs first when the page loads.
+        /// It creates an HttpClient to talk with the API.
+        /// </summary>
+        public IndexModel(ILogger<IndexModel> logger, IHttpClientFactory factory)
         {
-            _logger.LogInformation("Creating new task with title: {Title}", NewTaskTitle);
-            await _http.PostAsJsonAsync("api/tasks", new TaskItem { Title = NewTaskTitle });
+            _logger = logger;
+            _http = factory.CreateClient("TaskApi");
         }
-        return RedirectToPage();
-    }
-    /// <summary>
-    /// Deletes a task by its id
-    /// </summary>
-    /// <param name="id">The unique identifier of the task to delete</param>
-    public async Task<IActionResult> OnPostDeleteAsync(int id)
-    {
-        _logger.LogInformation("Deleting task with id: {Id}", id);
-        await _http.DeleteAsync($"api/tasks/{id}");
-        return RedirectToPage();
+
+        /// <summary>
+        /// Handles GET requests to the page. Loads all tasks
+        /// </summary>
+        public async Task OnGetAsync()
+        {
+            _logger.LogInformation("Loading tasks from API...");
+            Tasks = await _http.GetFromJsonAsync<List<TaskItem>>("api/tasks") ?? new();
+            _logger.LogInformation("Loaded {Count} tasks", Tasks.Count);
+        }
+
+        /// <summary>
+        /// Handles POST requests to the page. Creates a new task
+        /// </summary>
+        public async Task<IActionResult> OnPostAsync()
+        {
+            if (!string.IsNullOrWhiteSpace(NewTaskTitle))
+            {
+                var newTask = new TaskItem
+                {
+                    Title = NewTaskTitle,
+                    Description = NewDescription ?? "",
+                    Assignee = string.IsNullOrWhiteSpace(NewAssignee) ? null : NewAssignee,
+                    Priority = string.IsNullOrWhiteSpace(NewPriority) ? null : NewPriority,
+                    IsCompleted = NewIsCompleted
+                };
+
+                _logger.LogInformation("Creating new task: {Title}", newTask.Title);
+                var response = await _http.PostAsJsonAsync("api/tasks", newTask);
+
+                if (!response.IsSuccessStatusCode)
+                    _logger.LogWarning("API rejected task. Status: {Status}", response.StatusCode);
+            }
+
+            return RedirectToPage();
+        }
+
+        /// <summary>
+        /// Deletes a task by its id
+        /// </summary>
+        /// <param name="id">The unique identifier of the task to delete</param>
+        public async Task<IActionResult> OnPostDeleteAsync(int id)
+        {
+            _logger.LogInformation("Deleting task ID: {Id}", id);
+            await _http.DeleteAsync($"api/tasks/{id}");
+            return RedirectToPage();
+        }
+
+        /// <summary>
+        /// Searches tasks by ID or assignee and displays only matching results.
+        /// </summary>
+        public async Task<IActionResult> OnGetSearchAsync(string? assignee, int? id)
+        {
+            _logger.LogInformation("Searching tasks: ID={Id}, Assignee={Assignee}", id, assignee);
+
+            var allTasks = await _http.GetFromJsonAsync<List<TaskItem>>("api/tasks") ?? new();
+            IEnumerable<TaskItem> results = allTasks;
+
+            if (id.HasValue)
+                results = results.Where(t => t.Id == id.Value);
+
+            if (!string.IsNullOrWhiteSpace(assignee))
+                results = results.Where(t =>
+                    t.Assignee != null &&
+                    t.Assignee.Contains(assignee, StringComparison.OrdinalIgnoreCase));
+
+            SearchResults = results.ToList();
+            Tasks = allTasks;
+            return Page();
+        }
+
+        /// <summary>
+        /// Loads an existing task s info into the Update form by its ID.
+        /// </summary>
+        public async Task<IActionResult> OnPostLoadUpdateTaskAsync()
+        {
+            if (UpdateTaskId.HasValue)
+            {
+                var task = await _http.GetFromJsonAsync<TaskItem>($"api/tasks/{UpdateTaskId.Value}");
+                if (task != null)
+                    TaskToUpdate = task;
+                else
+                    ModelState.AddModelError("", "Task not found.");
+            }
+
+            return Page();
+        }
+
+        /// <summary>
+        /// Saves the updated details title, description, etc. back to the API.
+        /// </summary>
+        public async Task<IActionResult> OnPostSaveUpdateTaskAsync()
+        {
+            if (TaskToUpdate != null)
+            {
+                _logger.LogInformation("Saving changes for task ID {Id}", TaskToUpdate.Id);
+                var response = await _http.PutAsJsonAsync($"api/tasks/{TaskToUpdate.Id}", TaskToUpdate);
+
+                if (!response.IsSuccessStatusCode)
+                    _logger.LogWarning("Failed to update task {Id}. Status: {Status}", TaskToUpdate.Id, response.StatusCode);
+            }
+
+            //reset fields and reload list
+            TaskToUpdate = null;
+            UpdateTaskId = null;
+            ModelState.Clear();
+            Tasks = await _http.GetFromJsonAsync<List<TaskItem>>("api/tasks") ?? new();
+            return Page();
+        }
+
+        /// <summary>
+        /// updates the assignee name for a specific task.
+        /// </summary>
+        public async Task<IActionResult> OnPostUpdateAssigneeAsync(int id, string newAssignee)
+        {
+            _logger.LogInformation("Updating assignee for task {Id} to {Assignee}", id, newAssignee);
+
+            if (string.IsNullOrWhiteSpace(newAssignee))
+            {
+                ModelState.AddModelError("", "Assignee name cannot be empty.");
+                return Page();
+            }
+
+            var task = await _http.GetFromJsonAsync<TaskItem>($"api/tasks/{id}");
+            if (task != null)
+            {
+                task.Assignee = newAssignee;
+                var response = await _http.PutAsJsonAsync($"api/tasks/{id}", task);
+
+                if (!response.IsSuccessStatusCode)
+                    _logger.LogWarning("Failed to update assignee for task {Id}. Status: {Status}", id, response.StatusCode);
+            }
+
+            //reset and reload data
+            ResetInputFields();
+            Tasks = await _http.GetFromJsonAsync<List<TaskItem>>("api/tasks") ?? new();
+            return Page();
+        }
+
+        /// <summary>
+        /// Removes the assignee for a specific task.sets it to null or empty
+        /// </summary>
+        public async Task<IActionResult> OnPostRemoveAssigneeAsync(int id)
+        {
+            _logger.LogInformation("Removing assignee for task {Id}", id);
+
+            var task = await _http.GetFromJsonAsync<TaskItem>($"api/tasks/{id}");
+            if (task != null)
+            {
+                task.Assignee = null; 
+                var response = await _http.PutAsJsonAsync($"api/tasks/{id}", task);
+
+                if (!response.IsSuccessStatusCode)
+                    _logger.LogWarning("Failed to remove assignee for task {Id}. Status: {Status}", id, response.StatusCode);
+            }
+
+            //Reset and reload
+            ResetInputFields();
+            Tasks = await _http.GetFromJsonAsync<List<TaskItem>>("api/tasks") ?? new();
+            return Page();
+        }
+
+        /// <summary>
+        /// Updates the priority Low, Medium, High for a task.
+        /// </summary>
+        public async Task<IActionResult> OnPostUpdatePriorityAsync(int id, string newPriority)
+        {
+            _logger.LogInformation("Updating priority for task {Id} to {Priority}", id, newPriority);
+
+            var task = await _http.GetFromJsonAsync<TaskItem>($"api/tasks/{id}");
+            if (task != null)
+            {
+                task.Priority = string.IsNullOrWhiteSpace(newPriority) ? null : newPriority;
+                var response = await _http.PutAsJsonAsync($"api/tasks/{id}", task);
+
+                if (!response.IsSuccessStatusCode)
+                    _logger.LogWarning("Failed to update priority for task {Id}. Status: {Status}", id, response.StatusCode);
+            }
+
+            ResetInputFields();
+            Tasks = await _http.GetFromJsonAsync<List<TaskItem>>("api/tasks") ?? new();
+            return Page();
+        }
+
+        /// <summary>
+        /// Removes the priority value from a task.
+        /// </summary>
+        public async Task<IActionResult> OnPostRemovePriorityAsync(int id)
+        {
+            _logger.LogInformation("Removing priority for task {Id}", id);
+
+            var task = await _http.GetFromJsonAsync<TaskItem>($"api/tasks/{id}");
+            if (task != null)
+            {
+                task.Priority = null;
+                var response = await _http.PutAsJsonAsync($"api/tasks/{id}", task);
+
+                if (!response.IsSuccessStatusCode)
+                    _logger.LogWarning("Failed to remove priority for task {Id}. Status: {Status}", id, response.StatusCode);
+            }
+
+            ResetInputFields();
+            Tasks = await _http.GetFromJsonAsync<List<TaskItem>>("api/tasks") ?? new();
+            return Page();
+        }
+
+        /// <summary>
+        /// Clears all input fields to prevent old values staying after postback.
+        /// </summary>
+        private void ResetInputFields()
+        {
+            NewTaskTitle = null;
+            NewDescription = null;
+            NewAssignee = null;
+            NewPriority = null;
+            NewIsCompleted = false;
+            ModelState.Clear();
+        }
     }
 }

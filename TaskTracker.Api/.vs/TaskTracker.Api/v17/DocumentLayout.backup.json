@@ -1,29 +1,12 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\josia\\OneDrive\\Desktop\\tempSource\\group-project-azure-devops-set-year-2-any-speed-run\\TaskTracker.Api\\",
+  "WorkspaceRootPath": "D:\\SET\\Software Quality\\GroupProject\\group-project-azure-devops-set-year-2-any-speed-run\\TaskTracker.Api\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{FDE00F95-35A2-4105-8098-FB89A96A66C8}|..\\TaskTracker.Web\\TaskTracker.Web.csproj|c:\\users\\josia\\onedrive\\desktop\\tempsource\\group-project-azure-devops-set-year-2-any-speed-run\\tasktracker.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{FDE00F95-35A2-4105-8098-FB89A96A66C8}|..\\TaskTracker.Web\\TaskTracker.Web.csproj|d:\\set\\software quality\\groupproject\\group-project-azure-devops-set-year-2-any-speed-run\\tasktracker.web\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{FDE00F95-35A2-4105-8098-FB89A96A66C8}|..\\TaskTracker.Web\\TaskTracker.Web.csproj|c:\\users\\josia\\onedrive\\desktop\\tempsource\\group-project-azure-devops-set-year-2-any-speed-run\\tasktracker.web\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{9190FE77-4E9E-45C0-8C9E-F53737846080}|TaskTracker.Api.csproj|c:\\users\\josia\\onedrive\\desktop\\tempsource\\group-project-azure-devops-set-year-2-any-speed-run\\tasktracker.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{9190FE77-4E9E-45C0-8C9E-F53737846080}|TaskTracker.Api.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{9190FE77-4E9E-45C0-8C9E-F53737846080}|TaskTracker.Api.csproj|c:\\users\\josia\\onedrive\\desktop\\tempsource\\group-project-azure-devops-set-year-2-any-speed-run\\tasktracker.api\\models\\taskitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9190FE77-4E9E-45C0-8C9E-F53737846080}|TaskTracker.Api.csproj|solutionrelative:models\\taskitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{FDE00F95-35A2-4105-8098-FB89A96A66C8}|..\\TaskTracker.Web\\TaskTracker.Web.csproj|c:\\users\\josia\\onedrive\\desktop\\tempsource\\group-project-azure-devops-set-year-2-any-speed-run\\tasktracker.web\\pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{FDE00F95-35A2-4105-8098-FB89A96A66C8}|..\\TaskTracker.Web\\TaskTracker.Web.csproj|c:\\users\\josia\\onedrive\\desktop\\tempsource\\group-project-azure-devops-set-year-2-any-speed-run\\tasktracker.web\\tasktracker.web.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{FDE00F95-35A2-4105-8098-FB89A96A66C8}|..\\TaskTracker.Web\\TaskTracker.Web.csproj|c:\\users\\josia\\onedrive\\desktop\\tempsource\\group-project-azure-devops-set-year-2-any-speed-run\\tasktracker.web\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{FDE00F95-35A2-4105-8098-FB89A96A66C8}|..\\TaskTracker.Web\\TaskTracker.Web.csproj|d:\\set\\software quality\\groupproject\\group-project-azure-devops-set-year-2-any-speed-run\\tasktracker.web\\pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -33,105 +16,32 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 8,
+          "SelectedChildIndex": 0,
           "Children": [
             {
-              "$type": "Bookmark",
-              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\SET\\Software Quality\\GroupProject\\group-project-azure-devops-set-year-2-any-speed-run\\TaskTracker.Web\\Pages\\Index.cshtml",
+              "RelativeDocumentMoniker": "..\\TaskTracker.Web\\Pages\\Index.cshtml",
+              "ToolTip": "D:\\SET\\Software Quality\\GroupProject\\group-project-azure-devops-set-year-2-any-speed-run\\TaskTracker.Web\\Pages\\Index.cshtml",
+              "RelativeToolTip": "..\\TaskTracker.Web\\Pages\\Index.cshtml",
+              "ViewState": "AgIAAMcBAAAAAAAAAADwv8sBAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-21T17:35:21.189Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "appsettings.json",
-              "DocumentMoniker": "C:\\Users\\josia\\OneDrive\\Desktop\\tempSource\\group-project-azure-devops-set-year-2-any-speed-run\\TaskTracker.Web\\appsettings.json",
-              "RelativeDocumentMoniker": "..\\TaskTracker.Web\\appsettings.json",
-              "ToolTip": "C:\\Users\\josia\\OneDrive\\Desktop\\tempSource\\group-project-azure-devops-set-year-2-any-speed-run\\TaskTracker.Web\\appsettings.json",
-              "RelativeToolTip": "..\\TaskTracker.Web\\appsettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-10-21T02:07:28.27Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "appsettings.json",
-              "DocumentMoniker": "C:\\Users\\josia\\OneDrive\\Desktop\\tempSource\\group-project-azure-devops-set-year-2-any-speed-run\\TaskTracker.Api\\appsettings.json",
-              "RelativeDocumentMoniker": "appsettings.json",
-              "ToolTip": "C:\\Users\\josia\\OneDrive\\Desktop\\tempSource\\group-project-azure-devops-set-year-2-any-speed-run\\TaskTracker.Api\\appsettings.json",
-              "RelativeToolTip": "appsettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-10-21T02:02:18.516Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\josia\\OneDrive\\Desktop\\tempSource\\group-project-azure-devops-set-year-2-any-speed-run\\TaskTracker.Web\\Pages\\Index.cshtml",
-              "RelativeDocumentMoniker": "..\\TaskTracker.Web\\Pages\\Index.cshtml",
-              "ToolTip": "C:\\Users\\josia\\OneDrive\\Desktop\\tempSource\\group-project-azure-devops-set-year-2-any-speed-run\\TaskTracker.Web\\Pages\\Index.cshtml",
-              "RelativeToolTip": "..\\TaskTracker.Web\\Pages\\Index.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-10-21T01:49:34.349Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "TaskTracker.Web",
-              "DocumentMoniker": "C:\\Users\\josia\\OneDrive\\Desktop\\tempSource\\group-project-azure-devops-set-year-2-any-speed-run\\TaskTracker.Web\\TaskTracker.Web.csproj",
-              "RelativeDocumentMoniker": "..\\TaskTracker.Web\\TaskTracker.Web.csproj",
-              "ToolTip": "C:\\Users\\josia\\OneDrive\\Desktop\\tempSource\\group-project-azure-devops-set-year-2-any-speed-run\\TaskTracker.Web\\TaskTracker.Web.csproj",
-              "RelativeToolTip": "..\\TaskTracker.Web\\TaskTracker.Web.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2025-10-21T01:48:05.507Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "TaskItem.cs",
-              "DocumentMoniker": "C:\\Users\\josia\\OneDrive\\Desktop\\tempSource\\group-project-azure-devops-set-year-2-any-speed-run\\TaskTracker.Api\\Models\\TaskItem.cs",
-              "RelativeDocumentMoniker": "Models\\TaskItem.cs",
-              "ToolTip": "C:\\Users\\josia\\OneDrive\\Desktop\\tempSource\\group-project-azure-devops-set-year-2-any-speed-run\\TaskTracker.Api\\Models\\TaskItem.cs",
-              "RelativeToolTip": "Models\\TaskItem.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAoAAAAWAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-21T01:46:23.712Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
               "Title": "Index.cshtml.cs",
-              "DocumentMoniker": "C:\\Users\\josia\\OneDrive\\Desktop\\tempSource\\group-project-azure-devops-set-year-2-any-speed-run\\TaskTracker.Web\\Pages\\Index.cshtml.cs",
+              "DocumentMoniker": "D:\\SET\\Software Quality\\GroupProject\\group-project-azure-devops-set-year-2-any-speed-run\\TaskTracker.Web\\Pages\\Index.cshtml.cs",
               "RelativeDocumentMoniker": "..\\TaskTracker.Web\\Pages\\Index.cshtml.cs",
-              "ToolTip": "C:\\Users\\josia\\OneDrive\\Desktop\\tempSource\\group-project-azure-devops-set-year-2-any-speed-run\\TaskTracker.Web\\Pages\\Index.cshtml.cs",
+              "ToolTip": "D:\\SET\\Software Quality\\GroupProject\\group-project-azure-devops-set-year-2-any-speed-run\\TaskTracker.Web\\Pages\\Index.cshtml.cs",
               "RelativeToolTip": "..\\TaskTracker.Web\\Pages\\Index.cshtml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAgAAAAAAAAAA==",
+              "ViewState": "AgIAAFwAAAAAAAAAAAAUwAgBAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-21T01:46:04.724Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\josia\\OneDrive\\Desktop\\tempSource\\group-project-azure-devops-set-year-2-any-speed-run\\TaskTracker.Web\\Program.cs",
-              "RelativeDocumentMoniker": "..\\TaskTracker.Web\\Program.cs",
-              "ToolTip": "C:\\Users\\josia\\OneDrive\\Desktop\\tempSource\\group-project-azure-devops-set-year-2-any-speed-run\\TaskTracker.Web\\Program.cs",
-              "RelativeToolTip": "..\\TaskTracker.Web\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAA6AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-21T01:39:14.074Z",
+              "WhenOpened": "2025-10-21T17:25:01.849Z",
               "EditorCaption": ""
             }
           ]
