@@ -384,7 +384,7 @@
                                             <input type="hidden" name="id" value="@task.Id" />
                                             <select name="newPriority"
                                                     class="form-select form-select-sm">
-                                                <option value="" selected="@(string.IsNullOrEmpty(task.Priority))">-- None --</option>
+                                                <option disabled value="">-- Select priority --</option>
                                                 <option value="Low" selected="@(task.Priority == "Low")">Low</option>
                                                 <option value="Medium" selected="@(task.Priority == "Medium")">Medium</option>
                                                 <option value="High" selected="@(task.Priority == "High")">High</option>

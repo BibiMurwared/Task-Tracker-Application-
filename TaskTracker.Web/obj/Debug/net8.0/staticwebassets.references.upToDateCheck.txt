@@ -128,3 +128,7 @@ D:\SET\Software Quality\GroupProject\group-project-azure-devops-set-year-2-any-s
 D:\SET\Software Quality\GroupProject\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\obj\Debug\net8.0\staticwebassets.build.json
 D:\SET\Software Quality\GroupProject\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\obj\Debug\net8.0\staticwebassets.build.json
 D:\SET\Software Quality\GroupProject\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\obj\Debug\net8.0\staticwebassets.build.json
+C:\GitHub\SENG2020A02\TaskTracker.Api\obj\Debug\net8.0\staticwebassets.build.json
+C:\GitHub\SENG2020A02\TaskTracker.Api\obj\Debug\net8.0\staticwebassets.build.json
+C:\GitHub\SENG2020A02\TaskTracker.Api\obj\Debug\net8.0\staticwebassets.build.json
+C:\GitHub\SENG2020A02\TaskTracker.Api\obj\Debug\net8.0\staticwebassets.build.json

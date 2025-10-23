@@ -136,6 +136,24 @@ namespace TaskTracker.Api.Controllers
             _repo.Update(existing);
             return NoContent(); // 204
         }
+
+        // Update priority — reject "None"
+        [HttpPut("{id:int}/priority")]
+        public IActionResult UpdatePriority(int id, [FromBody] PriorityRequest request)
+        {
+            if (request is null || string.IsNullOrWhiteSpace(request.Priority))
+                return BadRequest("Priority is required."); // 400
+
+            if (string.Equals(request.Priority, "None", StringComparison.OrdinalIgnoreCase))
+                return BadRequest("Setting priority to 'None' is not allowed. Use the remove endpoint instead."); // 400
+
+            var task = _repo.GetById(id);
+            if (task is null) return NotFound(); // 404
+
+            task.Priority = request.Priority.Trim();
+            _repo.Update(task);
+            return NoContent(); // 204
+        }
     }
 
     public sealed class AssigneeRequest

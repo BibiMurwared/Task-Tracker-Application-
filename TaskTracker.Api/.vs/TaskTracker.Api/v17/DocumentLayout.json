@@ -1,12 +1,13 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "D:\\SET\\Software Quality\\GroupProject\\group-project-azure-devops-set-year-2-any-speed-run\\TaskTracker.Api\\",
+  "WorkspaceRootPath": "C:\\GitHub\\SENG2020A02\\TaskTracker.Api\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{FDE00F95-35A2-4105-8098-FB89A96A66C8}|..\\TaskTracker.Web\\TaskTracker.Web.csproj|d:\\set\\software quality\\groupproject\\group-project-azure-devops-set-year-2-any-speed-run\\tasktracker.web\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{FDE00F95-35A2-4105-8098-FB89A96A66C8}|..\\TaskTracker.Web\\TaskTracker.Web.csproj|c:\\github\\seng2020a02\\tasktracker.web\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{FDE00F95-35A2-4105-8098-FB89A96A66C8}|..\\TaskTracker.Web\\TaskTracker.Web.csproj|d:\\set\\software quality\\groupproject\\group-project-azure-devops-set-year-2-any-speed-run\\tasktracker.web\\pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{9190FE77-4E9E-45C0-8C9E-F53737846080}|TaskTracker.Api.csproj|c:\\github\\seng2020a02\\tasktracker.api\\controllers\\taskitemscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9190FE77-4E9E-45C0-8C9E-F53737846080}|TaskTracker.Api.csproj|solutionrelative:controllers\\taskitemscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -16,32 +17,32 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "D:\\SET\\Software Quality\\GroupProject\\group-project-azure-devops-set-year-2-any-speed-run\\TaskTracker.Web\\Pages\\Index.cshtml",
-              "RelativeDocumentMoniker": "..\\TaskTracker.Web\\Pages\\Index.cshtml",
-              "ToolTip": "D:\\SET\\Software Quality\\GroupProject\\group-project-azure-devops-set-year-2-any-speed-run\\TaskTracker.Web\\Pages\\Index.cshtml*",
-              "RelativeToolTip": "..\\TaskTracker.Web\\Pages\\Index.cshtml*",
-              "ViewState": "AgIAABYBAAAAAAAAAAAAAKEBAAAwAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-10-21T17:35:21.189Z",
+              "DocumentIndex": 1,
+              "Title": "TaskItemsController.cs",
+              "DocumentMoniker": "C:\\GitHub\\SENG2020A02\\TaskTracker.Api\\Controllers\\TaskItemsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\TaskItemsController.cs",
+              "ToolTip": "C:\\GitHub\\SENG2020A02\\TaskTracker.Api\\Controllers\\TaskItemsController.cs",
+              "RelativeToolTip": "Controllers\\TaskItemsController.cs",
+              "ViewState": "AgIAAHAAAAAAAAAAAAAYwJwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T19:29:12.121Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Index.cshtml.cs",
-              "DocumentMoniker": "D:\\SET\\Software Quality\\GroupProject\\group-project-azure-devops-set-year-2-any-speed-run\\TaskTracker.Web\\Pages\\Index.cshtml.cs",
-              "RelativeDocumentMoniker": "..\\TaskTracker.Web\\Pages\\Index.cshtml.cs",
-              "ToolTip": "D:\\SET\\Software Quality\\GroupProject\\group-project-azure-devops-set-year-2-any-speed-run\\TaskTracker.Web\\Pages\\Index.cshtml.cs",
-              "RelativeToolTip": "..\\TaskTracker.Web\\Pages\\Index.cshtml.cs",
-              "ViewState": "AgIAACwAAAAAAAAAAAAwwAgBAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-21T17:25:01.849Z",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\GitHub\\SENG2020A02\\TaskTracker.Web\\Pages\\Index.cshtml",
+              "RelativeDocumentMoniker": "..\\TaskTracker.Web\\Pages\\Index.cshtml",
+              "ToolTip": "C:\\GitHub\\SENG2020A02\\TaskTracker.Web\\Pages\\Index.cshtml",
+              "RelativeToolTip": "..\\TaskTracker.Web\\Pages\\Index.cshtml",
+              "ViewState": "AgIAAEcBAAAAAAAAAAAAwN8BAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-23T19:13:48.712Z",
               "EditorCaption": ""
             }
           ]
