@@ -169,7 +169,8 @@
 
         <div class="collapse " id="searchTaskForm">
             <div class="card-body">
-                <form method="get" asp-page-handler="Search">
+                <form method="post" asp-page-handler="Search">
+
                     <div class="mb-3">
                         <input type="number" name="id" class="form-control" placeholder="Search by ID" />
                     </div>
@@ -384,7 +385,7 @@
                                             <input type="hidden" name="id" value="@task.Id" />
                                             <select name="newPriority"
                                                     class="form-select form-select-sm">
-                                                <option disabled value="">-- Select priority --</option>
+                                                <option value="" selected="@(string.IsNullOrEmpty(task.Priority))">-- None --</option>
                                                 <option value="Low" selected="@(task.Priority == "Low")">Low</option>
                                                 <option value="Medium" selected="@(task.Priority == "Medium")">Medium</option>
                                                 <option value="High" selected="@(task.Priority == "High")">High</option>

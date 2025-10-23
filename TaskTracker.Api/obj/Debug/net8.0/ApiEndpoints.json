@@ -154,33 +154,17 @@
   },
   {
     "ContainingType": "TaskTracker.Api.Controllers.TaskItemsController",
-    "Method": "UpdatePriority",
-    "RelativePath": "api/tasks/{id}/priority",
-    "HttpMethod": "PUT",
-    "IsController": true,
-    "Order": 0,
-    "Parameters": [
-      {
-        "Name": "id",
-        "Type": "System.Int32",
-        "IsRequired": true
-      },
-      {
-        "Name": "request",
-        "Type": "TaskTracker.Api.Controllers.PriorityRequest",
-        "IsRequired": true
-      }
-    ],
-    "ReturnTypes": []
-  },
-  {
-    "ContainingType": "TaskTracker.Api.Controllers.TaskItemsController",
-    "Method": "SearchByAssignee",
+    "Method": "Search",
     "RelativePath": "api/tasks/search",
     "HttpMethod": "GET",
     "IsController": true,
     "Order": 0,
     "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Nullable\u00601[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
       {
         "Name": "assignee",
         "Type": "System.String",

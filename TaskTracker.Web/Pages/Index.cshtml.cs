@@ -93,25 +93,56 @@ namespace TaskTracker.Web.Pages
         /// <summary>
         /// Searches tasks by ID or assignee and displays only matching results.
         /// </summary>
-        public async Task<IActionResult> OnGetSearchAsync(string? assignee, int? id)
+        public async Task<IActionResult> OnPostSearchAsync(string? assignee, int? id)
         {
-            _logger.LogInformation("Searching tasks: ID={Id}, Assignee={Assignee}", id, assignee);
+            _logger.LogInformation("Calling API search: id={Id}, assignee={Assignee}", id, assignee);
 
-            var allTasks = await _http.GetFromJsonAsync<List<TaskItem>>("api/tasks") ?? new();
-            IEnumerable<TaskItem> results = allTasks;
-
+            string query = "api/tasks/search";
             if (id.HasValue)
-                results = results.Where(t => t.Id == id.Value);
+            {
+                query += $"?id={id.Value}";
+            }
+            else if (!string.IsNullOrWhiteSpace(assignee))
+            {
+                query += $"?assignee={Uri.EscapeDataString(assignee)}";
+            }
+            else
+            {
+                //Reload the tasks list
+                Tasks = await _http.GetFromJsonAsync<List<TaskItem>>("api/tasks") ?? new();
+                return Page();
+            }
 
-            if (!string.IsNullOrWhiteSpace(assignee))
-                results = results.Where(t =>
-                    t.Assignee != null &&
-                    t.Assignee.Contains(assignee, StringComparison.OrdinalIgnoreCase));
+            try
+            {
+                var response = await _http.GetAsync(query);
 
-            SearchResults = results.ToList();
-            Tasks = allTasks;
+                if (response.IsSuccessStatusCode)
+                {
+                    SearchResults = await response.Content.ReadFromJsonAsync<List<TaskItem>>() ?? new();
+                    _logger.LogInformation("Found {Count} matching tasks", SearchResults.Count);
+                }
+                else if (response.StatusCode == System.Net.HttpStatusCode.NotFound)
+                {
+                    SearchResults = new List<TaskItem>();
+                    _logger.LogWarning("No matching results from API.");
+                }
+                else
+                {
+                    _logger.LogWarning("Unexpected API response: {Status}", response.StatusCode);
+                }
+            }
+            catch (Exception ex)
+            {
+                _logger.LogError(ex, "Error calling API search endpoint.");
+                SearchResults = new List<TaskItem>();
+            }
+
+            Tasks = await _http.GetFromJsonAsync<List<TaskItem>>("api/tasks") ?? new();
             return Page();
         }
+
+
 
         /// <summary>
         /// Loads an existing task s info into the Update form by its ID.

@@ -10,4 +10,8 @@
     <ProjectReference Include="..\TaskTracker.Api\TaskTracker.Api.csproj" />
   </ItemGroup>
 
+  <ItemGroup>
+    <Folder Include="Properties\" />
+  </ItemGroup>
+
 </Project>

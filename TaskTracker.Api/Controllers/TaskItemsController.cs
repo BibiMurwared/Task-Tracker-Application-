@@ -32,13 +32,28 @@ namespace TaskTracker.Api.Controllers
             return Ok(item); // 200
         }
 
-        // GET api/tasks/search?assignee=alice
+        
+        // GET api/tasks/search?id=5 or api/tasks/search?assignee=alice
         [HttpGet("search")]
-        public IActionResult SearchByAssignee([FromQuery] string assignee)
+        public IActionResult Search([FromQuery] int? id, [FromQuery] string? assignee)
         {
-            if (string.IsNullOrWhiteSpace(assignee)) return BadRequest("assignee is required."); // 400
-            var items = _repo.GetAll().Where(t => string.Equals(t.Assignee, assignee, StringComparison.OrdinalIgnoreCase));
-            return Ok(items); // 200
+            if (id.HasValue)
+            {
+                var item = _repo.GetById(id.Value);
+                if (item == null) return NotFound(); // 404
+                return Ok(new[] { item }); // 200
+            }
+
+            if (!string.IsNullOrWhiteSpace(assignee))
+            {
+                var items = _repo.GetAll()
+                    .Where(t => !string.IsNullOrEmpty(t.Assignee) &&
+                                t.Assignee.Contains(assignee, StringComparison.OrdinalIgnoreCase))
+                    .ToList();
+                return Ok(items); // 200 (even if empty list)
+            }
+
+            return BadRequest("Provide 'id' or 'assignee'."); // 400
         }
 
         // POST api/tasks
@@ -137,23 +152,6 @@ namespace TaskTracker.Api.Controllers
             return NoContent(); // 204
         }
 
-        // Update priority — reject "None"
-        [HttpPut("{id:int}/priority")]
-        public IActionResult UpdatePriority(int id, [FromBody] PriorityRequest request)
-        {
-            if (request is null || string.IsNullOrWhiteSpace(request.Priority))
-                return BadRequest("Priority is required."); // 400
-
-            if (string.Equals(request.Priority, "None", StringComparison.OrdinalIgnoreCase))
-                return BadRequest("Setting priority to 'None' is not allowed. Use the remove endpoint instead."); // 400
-
-            var task = _repo.GetById(id);
-            if (task is null) return NotFound(); // 404
-
-            task.Priority = request.Priority.Trim();
-            _repo.Update(task);
-            return NoContent(); // 204
-        }
     }
 
     public sealed class AssigneeRequest

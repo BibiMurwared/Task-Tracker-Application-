@@ -1,3 +1,4 @@
+
 # Created by https://www.toptal.com/developers/gitignore/api/visualstudio
 # Edit at https://www.toptal.com/developers/gitignore?templates=visualstudio
 
@@ -38,8 +39,10 @@ bld/
 
 # Visual Studio 2015/2017 cache/options directory
 .vs/
-# Uncomment if you have tasks that create the project's static files in wwwroot
-#wwwroot/
+# --- SHARE LAUNCH SETTINGS ACROSS ALL DEVELOPERS ---
+# Allow launchSettings.json to be tracked (so ports are identical for everyone)
+!**/Properties/launchSettings.json
+
 
 # Visual Studio 2017 auto generated files
 Generated\ Files/
