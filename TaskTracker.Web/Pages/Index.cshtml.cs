@@ -76,7 +76,9 @@ namespace TaskTracker.Web.Pages
                     _logger.LogWarning("API rejected task. Status: {Status}", response.StatusCode);
             }
 
-            return RedirectToPage();
+            Tasks = await _http.GetFromJsonAsync<List<TaskItem>>("api/tasks") ?? new();
+            ResetInputFields();
+            return Page();
         }
 
         /// <summary>

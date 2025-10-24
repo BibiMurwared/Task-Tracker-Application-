@@ -425,7 +425,7 @@
             </button>
         </div>
         <!--here first asks for the task ID -->
-        <div class="card-body collapse @(Model.TaskToUpdate != null ? "show" : "")" id="updateTaskForm">
+        <div class="card-body collapse @(Model.TaskToUpdate != null ? "show" : "")" id="updateTaskForm" data-keep-open="true">
             <form method="post" asp-page-handler="LoadUpdateTask">
                 <div class="input-group mb-3">
                     <input asp-for="UpdateTaskId" class="form-control" placeholder="Enter task ID to load..." />
@@ -516,6 +516,15 @@
                     this.style.height = (this.scrollHeight) + "px";
                 });
             });
+        });
+        //script 4: Prevent "Update Task" from auto opening after other posts
+        document.addEventListener("DOMContentLoaded", () => {
+            if (!window.location.href.includes("LoadUpdateTask")) {
+                const updateForm = document.getElementById("updateTaskForm");
+                if (updateForm && updateForm.classList.contains("show")) {
+                    updateForm.classList.remove("show");
+                }
+            }
         });
     </script>
     }

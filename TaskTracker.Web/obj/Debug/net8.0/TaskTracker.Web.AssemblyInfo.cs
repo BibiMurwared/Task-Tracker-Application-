@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("TaskTracker.Web")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6efa8e1c4df7d0ef08bd554d3f04946d353ed8fe")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f941bf4fd7b08d7d3466bab74265cfc32416b659")]
 [assembly: System.Reflection.AssemblyProductAttribute("TaskTracker.Web")]
 [assembly: System.Reflection.AssemblyTitleAttribute("TaskTracker.Web")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
