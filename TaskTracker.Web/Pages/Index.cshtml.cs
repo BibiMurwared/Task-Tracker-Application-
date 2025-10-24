@@ -56,7 +56,7 @@ namespace TaskTracker.Web.Pages
         /// <summary>
         /// Handles POST requests to the page. Creates a new task
         /// </summary>
-        public async Task<IActionResult> OnPostAsync()
+        public async Task<IActionResult> OnPostAddTaskAsync()
         {
             if (!string.IsNullOrWhiteSpace(NewTaskTitle))
             {
