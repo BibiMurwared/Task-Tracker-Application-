@@ -3,6 +3,8 @@ using Microsoft.AspNetCore.Mvc.RazorPages;
 using System.Net.Http.Json;
 using System.Text.Json;
 using TaskTracker.Api.Models;
+using System.Net;
+using System.Net.Http.Json;
 
 namespace TaskTracker.Web.Pages
 {
@@ -151,17 +153,25 @@ namespace TaskTracker.Web.Pages
         /// </summary>
         public async Task<IActionResult> OnPostLoadUpdateTaskAsync()
         {
-            if (UpdateTaskId.HasValue)
+            if (!UpdateTaskId.HasValue)
             {
-                var task = await _http.GetFromJsonAsync<TaskItem>($"api/tasks/{UpdateTaskId.Value}");
-                if (task != null)
-                    TaskToUpdate = task;
-                else
-                    ModelState.AddModelError("", "Task not found.");
+                ModelState.AddModelError(string.Empty, "Enter task ID");
+                return Page();
             }
 
+            var resp = await _http.GetAsync($"api/tasks/{UpdateTaskId.Value}");
+            if (resp.StatusCode == HttpStatusCode.NotFound)
+            {
+                TaskToUpdate = null;
+                ModelState.AddModelError(string.Empty, "Task not found");
+                return Page();
+            }
+
+            resp.EnsureSuccessStatusCode();
+            TaskToUpdate = await resp.Content.ReadFromJsonAsync<TaskItem>();
             return Page();
         }
+
 
         /// <summary>
         /// Saves the updated details title, description, etc. back to the API.
