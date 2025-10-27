@@ -155,6 +155,13 @@
                 </div>
             </div>
         </div>
+        @if (TempData["AddTaskMessage"] != null)
+        {
+            <p class="feedback-message mt-2 mb-0 text-center fw-bold text-success">
+                @TempData["AddTaskMessage"]
+            </p>
+        }
+
     </div>
 
     <!-- ==SEARCH FOR TASK SECTION== -->
@@ -215,6 +222,14 @@
                     }
 
                 </form>
+                @if (TempData["SearchMessage"] != null)
+                {
+                    <p class="feedback-message mt-2 mb-0 text-center fw-bold text-success">
+                        @TempData["SearchMessage"]
+                    </p>
+                }
+
+
 
             </div>
         </div>
@@ -274,6 +289,13 @@
             </div>
 
         </div>
+        @if (TempData["DeleteMessage"] != null)
+        {
+            <p class="feedback-message mt-2 mb-0 text-center fw-bold text-success">
+                @TempData["DeleteMessage"]
+            </p>
+        }
+
     </div>
 
     <!-- ==MANAGE ASSIGNEE SECTION== -->
@@ -346,6 +368,12 @@
                 }
             </div>
         </div>
+        @if (TempData["AssigneeMessage"] != null)
+        {
+            <p class="feedback-message mt-2 mb-0 text-center fw-bold text-success">
+                @TempData["AssigneeMessage"]
+            </p>
+        }
     </div>
 
     <!-- ==MANAGE PRIORITY SECTION== -->
@@ -413,6 +441,12 @@
                 }
             </div>
         </div>
+        @if (TempData["PriorityMessage"] != null)
+        {
+            <p class="feedback-message mt-2 mb-0 text-center fw-bold text-success">
+                @TempData["PriorityMessage"]
+            </p>
+        }
     </div>
 
     <!-- ==UPDATE TASK SECTION== -->
@@ -425,7 +459,7 @@
             </button>
         </div>
         <!--here first asks for the task ID -->
-        <div class="card-body collapse @(Model.TaskToUpdate != null ? "show" : "")" id="updateTaskForm" data-keep-open="true">
+        <div class="card-body collapse @(Model.TaskToUpdate != null || (TempData["KeepUpdateOpen"] != null) ? "show" : "")" id="updateTaskForm" data-keep-open="true">
             <form method="post" asp-page-handler="LoadUpdateTask">
                 <div class="input-group mb-3">
                     <input asp-for="UpdateTaskId" class="form-control" placeholder="Enter task ID to load..." />
@@ -474,11 +508,19 @@
                 </form>
             }
         </div>
-    </div>
+        @if (TempData["UpdateTaskMessage"] != null)
+        {
+            <p class="feedback-message mt-2 mb-0 text-center fw-bold text-success">
+                @TempData["UpdateTaskMessage"]
+            </p>
+        }
 
+
+    </div>
 </div>
 
-@section Scripts {
+@section Scripts 
+{
     <script>
         //Script 1: for rotating arrows when each section opens/closes
         //this lets the down arrow icon spin when the collapsible section expands or hides
@@ -492,7 +534,6 @@
                 }
             });
         });
-
         //script 2: reset the search form after a search
         //this makes the search form clear itself a second after submission
         document.addEventListener("DOMContentLoaded", function () {
@@ -526,7 +567,82 @@
                 }
             }
         });
-    </script>
+        //Script 5 : Remember which sections were open before refresh        
+        document.addEventListener("DOMContentLoaded", function () {
+            const collapses = document.querySelectorAll(".collapse");
+            const openSectionsKey = "openSections";
+
+            // check if this is the first visit (fresh run)
+            const firstRun = sessionStorage.getItem("firstRunDone") === null;
+
+            if (firstRun) {
+                // clear old data from localStorage (fresh start)
+                localStorage.removeItem(openSectionsKey);
+
+                // mark session started
+                sessionStorage.setItem("firstRunDone", "true");
+
+                // open only Add Task section by default
+                const addTask = document.getElementById("addTaskForm");
+                if (addTask) {
+                    new bootstrap.Collapse(addTask, { toggle: true });
+                }
+            } else {
+                // reopen all sections that were open before refresh
+                const openSections = JSON.parse(localStorage.getItem(openSectionsKey) || "[]");
+                openSections.forEach(id => {
+                    const element = document.getElementById(id);
+                    if (element) {
+                        new bootstrap.Collapse(element, { toggle: true });
+                    }
+                });
+            }
+
+            // track open/close for future reloads
+            collapses.forEach(collapse => {
+                collapse.addEventListener("shown.bs.collapse", () => {
+                    let openSections = JSON.parse(localStorage.getItem(openSectionsKey) || "[]");
+                    if (!openSections.includes(collapse.id)) {
+                        openSections.push(collapse.id);
+                        localStorage.setItem(openSectionsKey, JSON.stringify(openSections));
+                    }
+                });
+
+                collapse.addEventListener("hidden.bs.collapse", () => {
+                    let openSections = JSON.parse(localStorage.getItem(openSectionsKey) || "[]");
+                    openSections = openSections.filter(id => id !== collapse.id);
+                    localStorage.setItem(openSectionsKey, JSON.stringify(openSections));
+                });
+            });
+        });
+        //Scrpit 6:auto hide feedback message after 3 seconds
+        document.addEventListener("DOMContentLoaded", function () {
+            const messages = document.querySelectorAll("p.feedback-message");
+            messages.forEach(msg => {
+                setTimeout(() => {
+                    msg.style.transition = "opacity 0.5s ease";
+                    msg.style.opacity = "0";
+                    setTimeout(() => msg.remove(), 500);
+                }, 3000); // wait 3 seconds before fading out
+            });
+        });
+       //Script 7: keep “Update Task” open after loading a task
+        document.addEventListener("DOMContentLoaded", function () {
+            const keepOpen = '@TempData["KeepUpdateOpen"]' === 'True';
+            if (keepOpen) {
+                const updateTaskForm = document.getElementById("updateTaskForm");
+                if (updateTaskForm && !updateTaskForm.classList.contains("show")) {
+                    new bootstrap.Collapse(updateTaskForm, { toggle: true });
+                }
+
+                const updateArrow = document.querySelector("button[data-bs-target='#updateTaskForm']");
+                if (updateArrow) {
+                    updateArrow.classList.add("rotate");
+                }
+            }
+        });
+
+     </script>
     }
 
 

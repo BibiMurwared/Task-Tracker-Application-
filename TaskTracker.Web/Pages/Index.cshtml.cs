@@ -1,4 +1,4 @@
-using Microsoft.AspNetCore.Mvc;
+﻿using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.RazorPages;
 using System.Net.Http.Json;
 using System.Text.Json;
@@ -12,6 +12,8 @@ namespace TaskTracker.Web.Pages
     {
         private readonly ILogger<IndexModel> _logger;
         private readonly HttpClient _http;
+
+        [TempData] public string? FeedbackMessage { get; set; }
 
         //these variables connect the web page form with backend data
         public List<TaskItem> Tasks { get; set; } = new();
@@ -73,9 +75,15 @@ namespace TaskTracker.Web.Pages
 
                 _logger.LogInformation("Creating new task: {Title}", newTask.Title);
                 var response = await _http.PostAsJsonAsync("api/tasks", newTask);
-
-                if (!response.IsSuccessStatusCode)
-                    _logger.LogWarning("API rejected task. Status: {Status}", response.StatusCode);
+                
+                if (response.IsSuccessStatusCode)
+                    TempData["AddTaskMessage"] = "✅ Task added successfully.";
+                else
+                    TempData["AddTaskMessage"] = "⚠️ Could not add task.";
+            }
+            else
+            {
+                FeedbackMessage = "⚠️ Task title cannot be empty.";
             }
 
             Tasks = await _http.GetFromJsonAsync<List<TaskItem>>("api/tasks") ?? new();
@@ -90,7 +98,15 @@ namespace TaskTracker.Web.Pages
         public async Task<IActionResult> OnPostDeleteAsync(int id)
         {
             _logger.LogInformation("Deleting task ID: {Id}", id);
-            await _http.DeleteAsync($"api/tasks/{id}");
+            var response = await _http.DeleteAsync($"api/tasks/{id}");
+            if (response.IsSuccessStatusCode)
+            {
+                TempData["DeleteMessage"] = "🗑️ Task deleted successfully.";
+            }
+            else
+            {
+                TempData["DeleteMessage"] = "⚠️ Could not delete the task.";
+            }
             return RedirectToPage();
         }
 
@@ -143,10 +159,18 @@ namespace TaskTracker.Web.Pages
             }
 
             Tasks = await _http.GetFromJsonAsync<List<TaskItem>>("api/tasks") ?? new();
+
+            if (SearchResults == null || SearchResults.Count == 0)
+            {
+                TempData["SearchMessage"] = "Task not found.";
+            }
+            else
+            {
+                TempData.Remove("SearchMessage"); // clear message if found
+            }
+
             return Page();
         }
-
-
 
         /// <summary>
         /// Loads an existing task s info into the Update form by its ID.
@@ -163,12 +187,15 @@ namespace TaskTracker.Web.Pages
             if (resp.StatusCode == HttpStatusCode.NotFound)
             {
                 TaskToUpdate = null;
-                ModelState.AddModelError(string.Empty, "Task not found");
+                TempData["UpdateTaskMessage"] = "⚠️ Task not found.";
                 return Page();
             }
 
             resp.EnsureSuccessStatusCode();
             TaskToUpdate = await resp.Content.ReadFromJsonAsync<TaskItem>();
+
+            Tasks = await _http.GetFromJsonAsync<List<TaskItem>>("api/tasks") ?? new();
+            TempData["KeepUpdateOpen"] = true;
             return Page();
         }
 
@@ -183,8 +210,15 @@ namespace TaskTracker.Web.Pages
                 _logger.LogInformation("Saving changes for task ID {Id}", TaskToUpdate.Id);
                 var response = await _http.PutAsJsonAsync($"api/tasks/{TaskToUpdate.Id}", TaskToUpdate);
 
-                if (!response.IsSuccessStatusCode)
+                if (response.IsSuccessStatusCode)
+                {
+                    TempData["UpdateTaskMessage"] = "✅ Task updated successfully.";
+                }
+                else
+                {
+                    TempData["UpdateTaskMessage"] = "⚠️ Could not update task.";
                     _logger.LogWarning("Failed to update task {Id}. Status: {Status}", TaskToUpdate.Id, response.StatusCode);
+                }
             }
 
             //reset fields and reload list
@@ -221,6 +255,18 @@ namespace TaskTracker.Web.Pages
             //reset and reload data
             ResetInputFields();
             Tasks = await _http.GetFromJsonAsync<List<TaskItem>>("api/tasks") ?? new();
+
+            if (task != null)
+            {
+                task.Assignee = newAssignee;
+                var response = await _http.PutAsJsonAsync($"api/tasks/{id}", task);
+
+                if (response.IsSuccessStatusCode)
+                    TempData["AssigneeMessage"] = "✅ Assignee updated successfully.";
+                else
+                    TempData["AssigneeMessage"] = "⚠️ could not update assignee.";
+            }
+
             return Page();
         }
 
@@ -266,6 +312,16 @@ namespace TaskTracker.Web.Pages
 
             ResetInputFields();
             Tasks = await _http.GetFromJsonAsync<List<TaskItem>>("api/tasks") ?? new();
+            if (task != null)
+            {
+                task.Priority = newPriority;
+                var response = await _http.PutAsJsonAsync($"api/tasks/{id}", task);
+
+                if (response.IsSuccessStatusCode)
+                    TempData["PriorityMessage"] = "✅ Priority updated successfully.";
+                else
+                    TempData["PriorityMessage"] = "⚠️ could not update Priority.";
+            }
             return Page();
         }
 
