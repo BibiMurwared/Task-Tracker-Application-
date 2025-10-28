@@ -158,3 +158,4 @@ C:\Users\picha\Desktop\group-project-azure-devops-set-year-2-any-speed-run\TaskT
 C:\Users\picha\Desktop\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\obj\Debug\net8.0\staticwebassets.build.json
 C:\Users\picha\Desktop\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\obj\Debug\net8.0\staticwebassets.build.json
 C:\Users\picha\Desktop\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\picha\Desktop\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\obj\Debug\net8.0\staticwebassets.build.json
