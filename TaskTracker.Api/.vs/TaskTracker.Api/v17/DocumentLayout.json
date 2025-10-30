@@ -3,6 +3,35 @@
   "WorkspaceRootPath": "C:\\Users\\picha\\Desktop\\group-project-azure-devops-set-year-2-any-speed-run\\TaskTracker.Api\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{9190FE77-4E9E-45C0-8C9E-F53737846080}|TaskTracker.Api.csproj|c:\\users\\picha\\desktop\\group-project-azure-devops-set-year-2-any-speed-run\\tasktracker.api\\services\\itaskrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9190FE77-4E9E-45C0-8C9E-F53737846080}|TaskTracker.Api.csproj|solutionrelative:services\\itaskrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9190FE77-4E9E-45C0-8C9E-F53737846080}|TaskTracker.Api.csproj|c:\\users\\picha\\desktop\\group-project-azure-devops-set-year-2-any-speed-run\\tasktracker.api\\services\\inmemorytaskrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9190FE77-4E9E-45C0-8C9E-F53737846080}|TaskTracker.Api.csproj|solutionrelative:services\\inmemorytaskrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDE00F95-35A2-4105-8098-FB89A96A66C8}|..\\TaskTracker.Web\\TaskTracker.Web.csproj|c:\\users\\picha\\desktop\\group-project-azure-devops-set-year-2-any-speed-run\\tasktracker.web\\pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDE00F95-35A2-4105-8098-FB89A96A66C8}|..\\TaskTracker.Web\\TaskTracker.Web.csproj|c:\\users\\picha\\desktop\\group-project-azure-devops-set-year-2-any-speed-run\\tasktracker.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9190FE77-4E9E-45C0-8C9E-F53737846080}|TaskTracker.Api.csproj|c:\\users\\picha\\desktop\\group-project-azure-devops-set-year-2-any-speed-run\\tasktracker.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9190FE77-4E9E-45C0-8C9E-F53737846080}|TaskTracker.Api.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9190FE77-4E9E-45C0-8C9E-F53737846080}|TaskTracker.Api.csproj|c:\\users\\picha\\desktop\\group-project-azure-devops-set-year-2-any-speed-run\\tasktracker.api\\models\\taskitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9190FE77-4E9E-45C0-8C9E-F53737846080}|TaskTracker.Api.csproj|solutionrelative:models\\taskitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9190FE77-4E9E-45C0-8C9E-F53737846080}|TaskTracker.Api.csproj|c:\\users\\picha\\desktop\\group-project-azure-devops-set-year-2-any-speed-run\\tasktracker.api\\controllers\\taskitemscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9190FE77-4E9E-45C0-8C9E-F53737846080}|TaskTracker.Api.csproj|solutionrelative:controllers\\taskitemscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDE00F95-35A2-4105-8098-FB89A96A66C8}|..\\TaskTracker.Web\\TaskTracker.Web.csproj|c:\\users\\picha\\desktop\\group-project-azure-devops-set-year-2-any-speed-run\\tasktracker.web\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{9190FE77-4E9E-45C0-8C9E-F53737846080}|TaskTracker.Api.csproj|c:\\users\\picha\\desktop\\group-project-azure-devops-set-year-2-any-speed-run\\tasktracker.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
       "RelativeMoniker": "D:0:0:{9190FE77-4E9E-45C0-8C9E-F53737846080}|TaskTracker.Api.csproj|solutionrelative:properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     }
@@ -14,7 +43,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 5,
+          "SelectedChildIndex": 6,
           "Children": [
             {
               "$type": "Bookmark",
@@ -38,7 +67,111 @@
             },
             {
               "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\picha\\Desktop\\group-project-azure-devops-set-year-2-any-speed-run\\TaskTracker.Web\\Program.cs",
+              "RelativeDocumentMoniker": "..\\TaskTracker.Web\\Program.cs",
+              "ToolTip": "C:\\Users\\picha\\Desktop\\group-project-azure-devops-set-year-2-any-speed-run\\TaskTracker.Web\\Program.cs",
+              "RelativeToolTip": "..\\TaskTracker.Web\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T16:36:46.007Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "ITaskRepository.cs",
+              "DocumentMoniker": "C:\\Users\\picha\\Desktop\\group-project-azure-devops-set-year-2-any-speed-run\\TaskTracker.Api\\Services\\ITaskRepository.cs",
+              "RelativeDocumentMoniker": "Services\\ITaskRepository.cs",
+              "ToolTip": "C:\\Users\\picha\\Desktop\\group-project-azure-devops-set-year-2-any-speed-run\\TaskTracker.Api\\Services\\ITaskRepository.cs",
+              "RelativeToolTip": "Services\\ITaskRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T16:36:32.706Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "InMemoryTaskRepository.cs",
+              "DocumentMoniker": "C:\\Users\\picha\\Desktop\\group-project-azure-devops-set-year-2-any-speed-run\\TaskTracker.Api\\Services\\InMemoryTaskRepository.cs",
+              "RelativeDocumentMoniker": "Services\\InMemoryTaskRepository.cs",
+              "ToolTip": "C:\\Users\\picha\\Desktop\\group-project-azure-devops-set-year-2-any-speed-run\\TaskTracker.Api\\Services\\InMemoryTaskRepository.cs",
+              "RelativeToolTip": "Services\\InMemoryTaskRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T16:36:18.982Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TaskItem.cs",
+              "DocumentMoniker": "C:\\Users\\picha\\Desktop\\group-project-azure-devops-set-year-2-any-speed-run\\TaskTracker.Api\\Models\\TaskItem.cs",
+              "RelativeDocumentMoniker": "Models\\TaskItem.cs",
+              "ToolTip": "C:\\Users\\picha\\Desktop\\group-project-azure-devops-set-year-2-any-speed-run\\TaskTracker.Api\\Models\\TaskItem.cs",
+              "RelativeToolTip": "Models\\TaskItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T16:36:00.902Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TaskItemsController.cs",
+              "DocumentMoniker": "C:\\Users\\picha\\Desktop\\group-project-azure-devops-set-year-2-any-speed-run\\TaskTracker.Api\\Controllers\\TaskItemsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\TaskItemsController.cs",
+              "ToolTip": "C:\\Users\\picha\\Desktop\\group-project-azure-devops-set-year-2-any-speed-run\\TaskTracker.Api\\Controllers\\TaskItemsController.cs",
+              "RelativeToolTip": "Controllers\\TaskItemsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T16:35:45.042Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\picha\\Desktop\\group-project-azure-devops-set-year-2-any-speed-run\\TaskTracker.Api\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\picha\\Desktop\\group-project-azure-devops-set-year-2-any-speed-run\\TaskTracker.Api\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T16:34:49.515Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\picha\\Desktop\\group-project-azure-devops-set-year-2-any-speed-run\\TaskTracker.Web\\Pages\\Index.cshtml",
+              "RelativeDocumentMoniker": "..\\TaskTracker.Web\\Pages\\Index.cshtml",
+              "ToolTip": "C:\\Users\\picha\\Desktop\\group-project-azure-devops-set-year-2-any-speed-run\\TaskTracker.Web\\Pages\\Index.cshtml",
+              "RelativeToolTip": "..\\TaskTracker.Web\\Pages\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-30T16:34:45.741Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\picha\\Desktop\\group-project-azure-devops-set-year-2-any-speed-run\\TaskTracker.Web\\Pages\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "..\\TaskTracker.Web\\Pages\\Index.cshtml.cs",
+              "ToolTip": "C:\\Users\\picha\\Desktop\\group-project-azure-devops-set-year-2-any-speed-run\\TaskTracker.Web\\Pages\\Index.cshtml.cs",
+              "RelativeToolTip": "..\\TaskTracker.Web\\Pages\\Index.cshtml.cs",
+              "ViewState": "AgIAAOwAAAAAAAAAAAAgwPoAAABPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T16:34:43.258Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
               "Title": "launchSettings.json",
               "DocumentMoniker": "C:\\Users\\picha\\Desktop\\group-project-azure-devops-set-year-2-any-speed-run\\TaskTracker.Api\\Properties\\launchSettings.json",
               "RelativeDocumentMoniker": "Properties\\launchSettings.json",

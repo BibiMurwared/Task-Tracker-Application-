@@ -249,7 +249,6 @@ namespace TaskTracker.Web.Pages
             if (string.IsNullOrWhiteSpace(newAssignee))
             {
                 ModelState.AddModelError("", "Assignee name cannot be empty.");
-                return Page();
             }
 
             var task = await _http.GetFromJsonAsync<TaskItem>($"api/tasks/{id}");

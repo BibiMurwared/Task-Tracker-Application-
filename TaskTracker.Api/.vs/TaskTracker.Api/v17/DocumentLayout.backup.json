@@ -3,7 +3,8 @@
   "WorkspaceRootPath": "C:\\Users\\picha\\Desktop\\group-project-azure-devops-set-year-2-any-speed-run\\TaskTracker.Api\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{FDE00F95-35A2-4105-8098-FB89A96A66C8}|..\\TaskTracker.Web\\TaskTracker.Web.csproj|c:\\users\\picha\\desktop\\group-project-azure-devops-set-year-2-any-speed-run\\tasktracker.web\\pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{9190FE77-4E9E-45C0-8C9E-F53737846080}|TaskTracker.Api.csproj|c:\\users\\picha\\desktop\\group-project-azure-devops-set-year-2-any-speed-run\\tasktracker.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{9190FE77-4E9E-45C0-8C9E-F53737846080}|TaskTracker.Api.csproj|solutionrelative:properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     }
   ],
   "DocumentGroupContainers": [
@@ -38,14 +39,14 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "Index.cshtml.cs",
-              "DocumentMoniker": "C:\\Users\\picha\\Desktop\\group-project-azure-devops-set-year-2-any-speed-run\\TaskTracker.Web\\Pages\\Index.cshtml.cs",
-              "RelativeDocumentMoniker": "..\\TaskTracker.Web\\Pages\\Index.cshtml.cs",
-              "ToolTip": "C:\\Users\\picha\\Desktop\\group-project-azure-devops-set-year-2-any-speed-run\\TaskTracker.Web\\Pages\\Index.cshtml.cs",
-              "RelativeToolTip": "..\\TaskTracker.Web\\Pages\\Index.cshtml.cs",
-              "ViewState": "AgIAAI8AAAAAAAAAAAAowJkAAABDAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-24T17:24:00.029Z",
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\picha\\Desktop\\group-project-azure-devops-set-year-2-any-speed-run\\TaskTracker.Api\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\picha\\Desktop\\group-project-azure-devops-set-year-2-any-speed-run\\TaskTracker.Api\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-28T16:40:35.568Z",
               "EditorCaption": ""
             }
           ]

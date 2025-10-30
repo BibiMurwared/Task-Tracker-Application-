@@ -1,4 +1,9 @@
-﻿using Microsoft.AspNetCore.Mvc;
+﻿//FILE: Controllers/TaskItemsController.cs
+//AUTHOUR: Rodrigo Pichara Gomes
+//DATE: 2025-10-10
+//DESCRIPTION: API Controller for managing Task Items.
+
+using Microsoft.AspNetCore.Mvc;
 using TaskTracker.Api.Models;
 using TaskTracker.Services;
 

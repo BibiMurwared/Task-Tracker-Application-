@@ -1,4 +1,8 @@
-﻿
+﻿//FILE: ITaskRepository.cs
+//AUTHOUR: Nicholas Reilly
+//DATE: 2025-10-10
+//DESCRIPTION: Defines the contract for managing task items in the TaskTracker application.
+
 using global::TaskTracker.Api.Models;
 using System.Collections.Generic;
 

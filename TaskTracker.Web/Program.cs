@@ -1,3 +1,8 @@
+//FILE: Program.cs
+//AUTHOUR: Rodrigo Pichara Gomes
+//DATE: 2025-10-10
+//DESCRIPTION: Main entry point for Task Tracker Web application.
+
 using Microsoft.AspNetCore.Builder;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Hosting;
