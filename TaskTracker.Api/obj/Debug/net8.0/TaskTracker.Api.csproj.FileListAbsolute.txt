@@ -1,0 +1,146 @@
+C:\Users\josia\OneDrive\Desktop\tempSource\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\josia\OneDrive\Desktop\tempSource\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\bin\Debug\net8.0\appsettings.json
+C:\Users\josia\OneDrive\Desktop\tempSource\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\bin\Debug\net8.0\TaskTracker.Api.staticwebassets.endpoints.json
+C:\Users\josia\OneDrive\Desktop\tempSource\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\bin\Debug\net8.0\TaskTracker.Api.exe
+C:\Users\josia\OneDrive\Desktop\tempSource\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\bin\Debug\net8.0\TaskTracker.Api.deps.json
+C:\Users\josia\OneDrive\Desktop\tempSource\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\bin\Debug\net8.0\TaskTracker.Api.runtimeconfig.json
+C:\Users\josia\OneDrive\Desktop\tempSource\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\bin\Debug\net8.0\TaskTracker.Api.dll
+C:\Users\josia\OneDrive\Desktop\tempSource\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\bin\Debug\net8.0\TaskTracker.Api.pdb
+C:\Users\josia\OneDrive\Desktop\tempSource\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\josia\OneDrive\Desktop\tempSource\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\josia\OneDrive\Desktop\tempSource\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\josia\OneDrive\Desktop\tempSource\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\josia\OneDrive\Desktop\tempSource\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\obj\Debug\net8.0\TaskTracker.Api.csproj.AssemblyReference.cache
+C:\Users\josia\OneDrive\Desktop\tempSource\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\obj\Debug\net8.0\TaskTracker.Api.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\josia\OneDrive\Desktop\tempSource\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\obj\Debug\net8.0\TaskTracker.Api.AssemblyInfoInputs.cache
+C:\Users\josia\OneDrive\Desktop\tempSource\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\obj\Debug\net8.0\TaskTracker.Api.AssemblyInfo.cs
+C:\Users\josia\OneDrive\Desktop\tempSource\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\obj\Debug\net8.0\TaskTracker.Api.csproj.CoreCompileInputs.cache
+C:\Users\josia\OneDrive\Desktop\tempSource\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\obj\Debug\net8.0\TaskTracker.Api.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\josia\OneDrive\Desktop\tempSource\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\obj\Debug\net8.0\TaskTracker.Api.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\josia\OneDrive\Desktop\tempSource\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\obj\Debug\net8.0\TaskTracker.Api.sourcelink.json
+C:\Users\josia\OneDrive\Desktop\tempSource\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\obj\Debug\net8.0\scopedcss\bundle\TaskTracker.Api.styles.css
+C:\Users\josia\OneDrive\Desktop\tempSource\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\josia\OneDrive\Desktop\tempSource\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\josia\OneDrive\Desktop\tempSource\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\josia\OneDrive\Desktop\tempSource\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\obj\Debug\net8.0\staticwebassets\msbuild.TaskTracker.Api.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\josia\OneDrive\Desktop\tempSource\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\obj\Debug\net8.0\staticwebassets\msbuild.TaskTracker.Api.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+C:\Users\josia\OneDrive\Desktop\tempSource\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\obj\Debug\net8.0\staticwebassets\msbuild.build.TaskTracker.Api.props
+C:\Users\josia\OneDrive\Desktop\tempSource\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.TaskTracker.Api.props
+C:\Users\josia\OneDrive\Desktop\tempSource\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.TaskTracker.Api.props
+C:\Users\josia\OneDrive\Desktop\tempSource\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\obj\Debug\net8.0\staticwebassets.pack.json
+C:\Users\josia\OneDrive\Desktop\tempSource\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\josia\OneDrive\Desktop\tempSource\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\obj\Debug\net8.0\TaskTrac.394E8570.Up2Date
+C:\Users\josia\OneDrive\Desktop\tempSource\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\obj\Debug\net8.0\TaskTracker.Api.dll
+C:\Users\josia\OneDrive\Desktop\tempSource\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\obj\Debug\net8.0\refint\TaskTracker.Api.dll
+C:\Users\josia\OneDrive\Desktop\tempSource\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\obj\Debug\net8.0\TaskTracker.Api.pdb
+C:\Users\josia\OneDrive\Desktop\tempSource\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\obj\Debug\net8.0\TaskTracker.Api.genruntimeconfig.cache
+C:\Users\josia\OneDrive\Desktop\tempSource\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\obj\Debug\net8.0\ref\TaskTracker.Api.dll
+D:\SET\Software Quality\GroupProject\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\bin\Debug\net8.0\appsettings.Development.json
+D:\SET\Software Quality\GroupProject\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\bin\Debug\net8.0\appsettings.json
+D:\SET\Software Quality\GroupProject\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\bin\Debug\net8.0\TaskTracker.Api.staticwebassets.endpoints.json
+D:\SET\Software Quality\GroupProject\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\bin\Debug\net8.0\TaskTracker.Api.exe
+D:\SET\Software Quality\GroupProject\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\bin\Debug\net8.0\TaskTracker.Api.deps.json
+D:\SET\Software Quality\GroupProject\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\bin\Debug\net8.0\TaskTracker.Api.runtimeconfig.json
+D:\SET\Software Quality\GroupProject\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\bin\Debug\net8.0\TaskTracker.Api.dll
+D:\SET\Software Quality\GroupProject\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\bin\Debug\net8.0\TaskTracker.Api.pdb
+D:\SET\Software Quality\GroupProject\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\bin\Debug\net8.0\Microsoft.OpenApi.dll
+D:\SET\Software Quality\GroupProject\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\SET\Software Quality\GroupProject\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\SET\Software Quality\GroupProject\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\SET\Software Quality\GroupProject\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\obj\Debug\net8.0\TaskTracker.Api.csproj.AssemblyReference.cache
+D:\SET\Software Quality\GroupProject\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\SET\Software Quality\GroupProject\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\obj\Debug\net8.0\TaskTracker.Api.GeneratedMSBuildEditorConfig.editorconfig
+D:\SET\Software Quality\GroupProject\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\obj\Debug\net8.0\TaskTracker.Api.AssemblyInfoInputs.cache
+D:\SET\Software Quality\GroupProject\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\obj\Debug\net8.0\TaskTracker.Api.AssemblyInfo.cs
+D:\SET\Software Quality\GroupProject\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\obj\Debug\net8.0\TaskTracker.Api.csproj.CoreCompileInputs.cache
+D:\SET\Software Quality\GroupProject\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\obj\Debug\net8.0\TaskTracker.Api.MvcApplicationPartsAssemblyInfo.cs
+D:\SET\Software Quality\GroupProject\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\obj\Debug\net8.0\TaskTracker.Api.MvcApplicationPartsAssemblyInfo.cache
+D:\SET\Software Quality\GroupProject\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\obj\Debug\net8.0\TaskTracker.Api.sourcelink.json
+D:\SET\Software Quality\GroupProject\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\SET\Software Quality\GroupProject\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\SET\Software Quality\GroupProject\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\SET\Software Quality\GroupProject\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\obj\Debug\net8.0\scopedcss\bundle\TaskTracker.Api.styles.css
+D:\SET\Software Quality\GroupProject\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\obj\Debug\net8.0\staticwebassets.build.json
+D:\SET\Software Quality\GroupProject\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\SET\Software Quality\GroupProject\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\obj\Debug\net8.0\staticwebassets.development.json
+D:\SET\Software Quality\GroupProject\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\SET\Software Quality\GroupProject\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\SET\Software Quality\GroupProject\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\obj\Debug\net8.0\TaskTrac.394E8570.Up2Date
+D:\SET\Software Quality\GroupProject\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\obj\Debug\net8.0\TaskTracker.Api.dll
+D:\SET\Software Quality\GroupProject\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\obj\Debug\net8.0\refint\TaskTracker.Api.dll
+D:\SET\Software Quality\GroupProject\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\obj\Debug\net8.0\TaskTracker.Api.pdb
+D:\SET\Software Quality\GroupProject\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\obj\Debug\net8.0\TaskTracker.Api.genruntimeconfig.cache
+D:\SET\Software Quality\GroupProject\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\obj\Debug\net8.0\ref\TaskTracker.Api.dll
+C:\GitHub\SENG2020A02\TaskTracker.Api\bin\Debug\net8.0\appsettings.Development.json
+C:\GitHub\SENG2020A02\TaskTracker.Api\bin\Debug\net8.0\appsettings.json
+C:\GitHub\SENG2020A02\TaskTracker.Api\bin\Debug\net8.0\TaskTracker.Api.staticwebassets.endpoints.json
+C:\GitHub\SENG2020A02\TaskTracker.Api\bin\Debug\net8.0\TaskTracker.Api.exe
+C:\GitHub\SENG2020A02\TaskTracker.Api\bin\Debug\net8.0\TaskTracker.Api.deps.json
+C:\GitHub\SENG2020A02\TaskTracker.Api\bin\Debug\net8.0\TaskTracker.Api.runtimeconfig.json
+C:\GitHub\SENG2020A02\TaskTracker.Api\bin\Debug\net8.0\TaskTracker.Api.dll
+C:\GitHub\SENG2020A02\TaskTracker.Api\bin\Debug\net8.0\TaskTracker.Api.pdb
+C:\GitHub\SENG2020A02\TaskTracker.Api\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\GitHub\SENG2020A02\TaskTracker.Api\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\GitHub\SENG2020A02\TaskTracker.Api\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\GitHub\SENG2020A02\TaskTracker.Api\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\GitHub\SENG2020A02\TaskTracker.Api\obj\Debug\net8.0\TaskTracker.Api.csproj.AssemblyReference.cache
+C:\GitHub\SENG2020A02\TaskTracker.Api\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\GitHub\SENG2020A02\TaskTracker.Api\obj\Debug\net8.0\TaskTracker.Api.GeneratedMSBuildEditorConfig.editorconfig
+C:\GitHub\SENG2020A02\TaskTracker.Api\obj\Debug\net8.0\TaskTracker.Api.AssemblyInfoInputs.cache
+C:\GitHub\SENG2020A02\TaskTracker.Api\obj\Debug\net8.0\TaskTracker.Api.AssemblyInfo.cs
+C:\GitHub\SENG2020A02\TaskTracker.Api\obj\Debug\net8.0\TaskTracker.Api.csproj.CoreCompileInputs.cache
+C:\GitHub\SENG2020A02\TaskTracker.Api\obj\Debug\net8.0\TaskTracker.Api.MvcApplicationPartsAssemblyInfo.cs
+C:\GitHub\SENG2020A02\TaskTracker.Api\obj\Debug\net8.0\TaskTracker.Api.MvcApplicationPartsAssemblyInfo.cache
+C:\GitHub\SENG2020A02\TaskTracker.Api\obj\Debug\net8.0\TaskTracker.Api.sourcelink.json
+C:\GitHub\SENG2020A02\TaskTracker.Api\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\GitHub\SENG2020A02\TaskTracker.Api\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\GitHub\SENG2020A02\TaskTracker.Api\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\GitHub\SENG2020A02\TaskTracker.Api\obj\Debug\net8.0\scopedcss\bundle\TaskTracker.Api.styles.css
+C:\GitHub\SENG2020A02\TaskTracker.Api\obj\Debug\net8.0\staticwebassets.build.json
+C:\GitHub\SENG2020A02\TaskTracker.Api\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\GitHub\SENG2020A02\TaskTracker.Api\obj\Debug\net8.0\staticwebassets.development.json
+C:\GitHub\SENG2020A02\TaskTracker.Api\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\GitHub\SENG2020A02\TaskTracker.Api\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\GitHub\SENG2020A02\TaskTracker.Api\obj\Debug\net8.0\TaskTrac.394E8570.Up2Date
+C:\GitHub\SENG2020A02\TaskTracker.Api\obj\Debug\net8.0\TaskTracker.Api.dll
+C:\GitHub\SENG2020A02\TaskTracker.Api\obj\Debug\net8.0\refint\TaskTracker.Api.dll
+C:\GitHub\SENG2020A02\TaskTracker.Api\obj\Debug\net8.0\TaskTracker.Api.pdb
+C:\GitHub\SENG2020A02\TaskTracker.Api\obj\Debug\net8.0\TaskTracker.Api.genruntimeconfig.cache
+C:\GitHub\SENG2020A02\TaskTracker.Api\obj\Debug\net8.0\ref\TaskTracker.Api.dll
+C:\Users\picha\Desktop\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\picha\Desktop\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\bin\Debug\net8.0\appsettings.json
+C:\Users\picha\Desktop\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\bin\Debug\net8.0\TaskTracker.Api.staticwebassets.endpoints.json
+C:\Users\picha\Desktop\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\bin\Debug\net8.0\TaskTracker.Api.exe
+C:\Users\picha\Desktop\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\bin\Debug\net8.0\TaskTracker.Api.deps.json
+C:\Users\picha\Desktop\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\bin\Debug\net8.0\TaskTracker.Api.runtimeconfig.json
+C:\Users\picha\Desktop\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\bin\Debug\net8.0\TaskTracker.Api.dll
+C:\Users\picha\Desktop\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\bin\Debug\net8.0\TaskTracker.Api.pdb
+C:\Users\picha\Desktop\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\picha\Desktop\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\picha\Desktop\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\picha\Desktop\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\picha\Desktop\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\obj\Debug\net8.0\TaskTracker.Api.csproj.AssemblyReference.cache
+C:\Users\picha\Desktop\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\obj\Debug\net8.0\TaskTracker.Api.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\picha\Desktop\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\obj\Debug\net8.0\TaskTracker.Api.AssemblyInfoInputs.cache
+C:\Users\picha\Desktop\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\obj\Debug\net8.0\TaskTracker.Api.AssemblyInfo.cs
+C:\Users\picha\Desktop\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\obj\Debug\net8.0\TaskTracker.Api.csproj.CoreCompileInputs.cache
+C:\Users\picha\Desktop\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\obj\Debug\net8.0\TaskTracker.Api.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\picha\Desktop\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\obj\Debug\net8.0\TaskTracker.Api.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\picha\Desktop\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\obj\Debug\net8.0\TaskTracker.Api.sourcelink.json
+C:\Users\picha\Desktop\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\obj\Debug\net8.0\scopedcss\bundle\TaskTracker.Api.styles.css
+C:\Users\picha\Desktop\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\picha\Desktop\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\picha\Desktop\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\picha\Desktop\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\obj\Debug\net8.0\staticwebassets\msbuild.TaskTracker.Api.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\picha\Desktop\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\obj\Debug\net8.0\staticwebassets\msbuild.TaskTracker.Api.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+C:\Users\picha\Desktop\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\obj\Debug\net8.0\staticwebassets\msbuild.build.TaskTracker.Api.props
+C:\Users\picha\Desktop\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.TaskTracker.Api.props
+C:\Users\picha\Desktop\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.TaskTracker.Api.props
+C:\Users\picha\Desktop\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\obj\Debug\net8.0\staticwebassets.pack.json
+C:\Users\picha\Desktop\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\picha\Desktop\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\obj\Debug\net8.0\TaskTrac.394E8570.Up2Date
+C:\Users\picha\Desktop\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\obj\Debug\net8.0\TaskTracker.Api.dll
+C:\Users\picha\Desktop\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\obj\Debug\net8.0\refint\TaskTracker.Api.dll
+C:\Users\picha\Desktop\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\obj\Debug\net8.0\TaskTracker.Api.pdb
+C:\Users\picha\Desktop\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\obj\Debug\net8.0\TaskTracker.Api.genruntimeconfig.cache
+C:\Users\picha\Desktop\group-project-azure-devops-set-year-2-any-speed-run\TaskTracker.Api\obj\Debug\net8.0\ref\TaskTracker.Api.dll

@@ -1,0 +1,56 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\picha\\Desktop\\group-project-azure-devops-set-year-2-any-speed-run\\TaskTracker.Api\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FDE00F95-35A2-4105-8098-FB89A96A66C8}|..\\TaskTracker.Web\\TaskTracker.Web.csproj|c:\\users\\picha\\desktop\\group-project-azure-devops-set-year-2-any-speed-run\\tasktracker.web\\pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{2826931d-bb12-452c-b660-c21852fb5da2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{6d4078d1-5951-4ed1-ac0e-0a8099c1cce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\picha\\Desktop\\group-project-azure-devops-set-year-2-any-speed-run\\TaskTracker.Web\\Pages\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "..\\TaskTracker.Web\\Pages\\Index.cshtml.cs",
+              "ToolTip": "C:\\Users\\picha\\Desktop\\group-project-azure-devops-set-year-2-any-speed-run\\TaskTracker.Web\\Pages\\Index.cshtml.cs",
+              "RelativeToolTip": "..\\TaskTracker.Web\\Pages\\Index.cshtml.cs",
+              "ViewState": "AgIAAI8AAAAAAAAAAAAowJkAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T17:24:00.029Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
