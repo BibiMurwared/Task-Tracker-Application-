@@ -1,3 +1,0 @@
-﻿<Project>
-  <Import Project="..\build\TaskTracker.Web.props" />
-</Project>
