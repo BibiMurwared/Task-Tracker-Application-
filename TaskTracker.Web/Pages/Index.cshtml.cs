@@ -1,4 +1,14 @@
-﻿using Microsoft.AspNetCore.Mvc;
+﻿/*
+ FILE     : Index.cshtml.cs
+ PROJECT  : TaskTracker Web Application
+ AUTHOR   : Josiah Williams, Bibi Murwared
+ DATE     : 1015-10-30
+ DESCRIPTION:This file contains the PageModel logic for the main Task Tracker page.
+ Each method below (OnGet, OnPostAddTask, OnPostSearch, etc.) acts as a page handler.
+ These handlers communicate with the Task Tracker API using HttpClient to retrieve, create, update, 
+ or delete tasks. The results are stored in the model properties and displayed in Index.cshtml.
+*/
+using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.RazorPages;
 using System.Net.Http.Json;
 using System.Text.Json;

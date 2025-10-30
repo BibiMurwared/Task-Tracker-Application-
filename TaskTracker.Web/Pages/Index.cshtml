@@ -1,4 +1,16 @@
-﻿@page
+﻿@* 
+FILE   : Index.cshtml
+PROJECT: TaskTracker Web Application
+AUTHOR : Bibi Murwared
+DATE   : 2025-10-30
+DESCRIPTION: This Razor Page displays the main Task Tracker interface. 
+The page allows the user to add new tasks, search for tasks, 
+view all tasks, update a task, and manage task assignees and priorities.
+The UI communicates with the Task Tracker API using page handlers in the code-behind.
+
+*@
+
+@page
 @model TaskTracker.Web.Pages.IndexModel
 @{
     ViewData["Title"] = "Task Tracker";
@@ -15,86 +27,6 @@
     </div>
 </div>
 
-<!-- ==PAGE STYLE== -->
-<!--custom CSS styles to make everything look clean and colorful -->
-<style>
-    .custom-header {
-        background-color: #f8f9fa; border-bottom: 1px solid #ccc;  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
-        margin-bottom: 20px; padding: 10px 20px;  display: flex; justify-content: space-between; align-items: center;
-    }
-    .app-title {
-        color: #0078D7;font-weight: bold; font-size: 2.8rem; display: flex; align-items: center; gap: 12px;
-        text-shadow: 1px 1px 2px #b3d4fc; 
-    }
-    .app-title .icon-img {
-            height: 45px; width: 45px;
-        }
-    .app-subtitle {
-        font-size: 1.5rem; color: #555; text-shadow: 1px 1px 2px #cce5ff;margin-right: 5px;
-    }
-    .header-left {
-        display: flex; flex-direction: column; align-items: flex-start; gap: 3px;
-    }
-
-    table.table th, table.table td {
-        vertical-align: middle; text-align: center;
-    }
-    table.table td {
-        white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 180px;
-    }
-    table.table th {
-        background-color: #212529;  color: white;
-    }
-    .table-striped > tbody > tr:nth-of-type(odd) {
-        background-color: #f8f9fa;
-    }
-    .bg-lightgreen {
-        background-color: #49cc90 !important; 
-    }
-
-    .btn-searchblue {
-        background-color: #0B8FF4;color: white;
-    }
-
-    .btn-lightgray {
-        background-color: #d3d3d3; color: #333;
-    }
-    .btn-long {
-        width: 100%;
-    }
-    .center-button {
-        display: flex; justify-content: center;
-    }
-    .btn-outline-blue {
-        border: 1px solid #0B8FF4; color: #0B8FF4;  background-color: transparent;
-    }
-    .btn-outline-red {
-        border: 1px solid #dc3545;  color: #dc3545;  background-color: transparent;
-    }
-    .arrow-btn {
-        background: none; border: none; color: white; font-size: 1.2rem;cursor: pointer;transition: transform 0.3s ease;
-    }
-    .arrow-btn.rotate {
-       transform: rotate(180deg);
-        }
-    .auto-grow {
-        resize: none;  overflow-y: hidden;  min-height: 40px; 
-    }
-    .manage-table .edit-cell form {
-        display: flex; justify-content: center;  align-items: center;
-    }
-    .manage-table .action-stack .btn {
-        width: 100px;   text-align: center;  padding: 4px 0; 
-    }
-    .manage-table .action-stack {
-        display: flex; flex-direction: column;align-items: center; gap: 8px;
-    }
-    .manage-table input.form-control-sm, .manage-table select.form-select-sm {
-        text-align: center; width: 160px;
-    }
-
-
-</style>
 
 <div class="container mt-4">
 
@@ -519,130 +451,5 @@
     </div>
 </div>
 
-@section Scripts 
-{
-    <script>
-        //Script 1: for rotating arrows when each section opens/closes
-        //this lets the down arrow icon spin when the collapsible section expands or hides
-        document.addEventListener("DOMContentLoaded", () => {
-            document.querySelectorAll(".arrow-btn").forEach(button => {
-                const target = document.querySelector(button.dataset.bsTarget);
-
-                if (target) {
-                    target.addEventListener("shown.bs.collapse", () => button.classList.add("rotate"));
-                    target.addEventListener("hidden.bs.collapse", () => button.classList.remove("rotate"));
-                }
-            });
-        });
-        //script 2: reset the search form after a search
-        //this makes the search form clear itself a second after submission
-        document.addEventListener("DOMContentLoaded", function () {
-            const form = document.querySelector("form[asp-page-handler='Search']");
-            if (form) {
-                form.addEventListener("submit", function () {
-                    setTimeout(() => {
-                        form.reset(); 
-                    }, 100);
-                });
-            }
-        });
-        //script 3:Auto grow textarea when typing
-        document.addEventListener('DOMContentLoaded', function () {
-            const textareas = document.querySelectorAll('.auto-grow');
-
-            textareas.forEach(textarea => {
-                textarea.setAttribute("style", "height:" + (textarea.scrollHeight) + "px;overflow-y:hidden;");
-                textarea.addEventListener("input", function () {
-                    this.style.height = "auto";
-                    this.style.height = (this.scrollHeight) + "px";
-                });
-            });
-        });
-        //script 4: Prevent "Update Task" from auto opening after other posts
-        document.addEventListener("DOMContentLoaded", () => {
-            if (!window.location.href.includes("LoadUpdateTask")) {
-                const updateForm = document.getElementById("updateTaskForm");
-                if (updateForm && updateForm.classList.contains("show")) {
-                    updateForm.classList.remove("show");
-                }
-            }
-        });
-        //Script 5 : Remember which sections were open before refresh        
-        document.addEventListener("DOMContentLoaded", function () {
-            const collapses = document.querySelectorAll(".collapse");
-            const openSectionsKey = "openSections";
-
-            // check if this is the first visit (fresh run)
-            const firstRun = sessionStorage.getItem("firstRunDone") === null;
-
-            if (firstRun) {
-                // clear old data from localStorage (fresh start)
-                localStorage.removeItem(openSectionsKey);
-
-                // mark session started
-                sessionStorage.setItem("firstRunDone", "true");
-
-                // open only Add Task section by default
-                const addTask = document.getElementById("addTaskForm");
-                if (addTask) {
-                    new bootstrap.Collapse(addTask, { toggle: true });
-                }
-            } else {
-                // reopen all sections that were open before refresh
-                const openSections = JSON.parse(localStorage.getItem(openSectionsKey) || "[]");
-                openSections.forEach(id => {
-                    const element = document.getElementById(id);
-                    if (element) {
-                        new bootstrap.Collapse(element, { toggle: true });
-                    }
-                });
-            }
-
-            // track open/close for future reloads
-            collapses.forEach(collapse => {
-                collapse.addEventListener("shown.bs.collapse", () => {
-                    let openSections = JSON.parse(localStorage.getItem(openSectionsKey) || "[]");
-                    if (!openSections.includes(collapse.id)) {
-                        openSections.push(collapse.id);
-                        localStorage.setItem(openSectionsKey, JSON.stringify(openSections));
-                    }
-                });
-
-                collapse.addEventListener("hidden.bs.collapse", () => {
-                    let openSections = JSON.parse(localStorage.getItem(openSectionsKey) || "[]");
-                    openSections = openSections.filter(id => id !== collapse.id);
-                    localStorage.setItem(openSectionsKey, JSON.stringify(openSections));
-                });
-            });
-        });
-        //Scrpit 6:auto hide feedback message after 3 seconds
-        document.addEventListener("DOMContentLoaded", function () {
-            const messages = document.querySelectorAll("p.feedback-message");
-            messages.forEach(msg => {
-                setTimeout(() => {
-                    msg.style.transition = "opacity 0.5s ease";
-                    msg.style.opacity = "0";
-                    setTimeout(() => msg.remove(), 500);
-                }, 3000); // wait 3 seconds before fading out
-            });
-        });
-       //Script 7: keep “Update Task” open after loading a task
-        document.addEventListener("DOMContentLoaded", function () {
-            const keepOpen = '@TempData["KeepUpdateOpen"]' === 'True';
-            if (keepOpen) {
-                const updateTaskForm = document.getElementById("updateTaskForm");
-                if (updateTaskForm && !updateTaskForm.classList.contains("show")) {
-                    new bootstrap.Collapse(updateTaskForm, { toggle: true });
-                }
-
-                const updateArrow = document.querySelector("button[data-bs-target='#updateTaskForm']");
-                if (updateArrow) {
-                    updateArrow.classList.add("rotate");
-                }
-            }
-        });
-
-     </script>
-    }
 
 

@@ -1,4 +1,15 @@
-﻿<!DOCTYPE html>
+﻿@* 
+FILE   : _Layout.cshtml
+PROJECT: TaskTracker Web Application
+AUTHOR : Bibi Murwared
+DATE   : 2025-10-30
+DESCRIPTION: This is the main layout page used by Razor Pages. It defines the common
+structure of the website, including the header, footer, and script/style references. 
+All pages in the site are displayed inside the @RenderBody() section.This layout ensures 
+the entire site has a consistent look.
+*@
+
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="utf-8" />
@@ -55,6 +66,7 @@
     <script src="~/lib/jquery/dist/jquery.min.js"></script>
     <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
     <script src="~/js/site.js" asp-append-version="true"></script>
+    <script src="~/js/site.js"></script>
 
     @await RenderSectionAsync("Scripts", required: false)
 </body>

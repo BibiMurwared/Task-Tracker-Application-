@@ -1,3 +1,12 @@
+/* 
+   File: site.css
+   Project: TaskTracker Web Application
+   Author: Bibi Murwared
+   DATE   : 2025-10-30
+   Description: main stylesheet for layout, tables, buttons, and section UI.
+*/
+
+/* base html text scaling */
 html {
   font-size: 14px;
 }
@@ -8,6 +17,7 @@ html {
   }
 }
 
+/* focus outline styles for inputs and buttons */
 .btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
   box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
 }
@@ -20,3 +30,157 @@ html {
 body {
   margin-bottom: 60px;
 }
+
+/* page header styling */
+.custom-header {
+    background-color: #f8f9fa;
+    border-bottom: 1px solid #ccc;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    margin-bottom: 20px;
+    padding: 10px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* app title styling */
+.app-title {
+    color: #0078D7;
+    font-weight: bold;
+    font-size: 2.8rem;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-shadow: 1px 1px 2px #b3d4fc;
+}
+
+.app-title .icon-img {
+        height: 45px;
+        width: 45px;
+    }
+
+/*subtitle under app title */
+.app-subtitle {
+    font-size: 1.5rem;
+    color: #555;
+    text-shadow: 1px 1px 2px #cce5ff;
+    margin-right: 5px;
+}
+
+.header-left {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 3px;
+}
+
+/*general table cell alignment */
+table.table th, table.table td {
+    vertical-align: middle;
+    text-align: center;
+}
+
+/*limit cell text length and show ellipsis */
+table.table td {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 180px;
+}
+
+table.table th {
+    background-color: #212529;
+    color: white;
+}
+
+/*alternate row color */
+.table-striped > tbody > tr:nth-of-type(odd) {
+    background-color: #f8f9fa;
+}
+
+.bg-lightgreen {
+    background-color: #49cc90 !important;
+}
+
+.btn-searchblue {
+    background-color: #0B8FF4;
+    color: white;
+}
+
+.btn-lightgray {
+    background-color: #d3d3d3;
+    color: #333;
+}
+
+.btn-long {
+    width: 100%;
+}
+
+/*center any container content horizontally */
+.center-button {
+    display: flex;
+    justify-content: center;
+}
+
+.btn-outline-blue {
+    border: 1px solid #0B8FF4;
+    color: #0B8FF4;
+    background-color: transparent;
+}
+
+.btn-outline-red {
+    border: 1px solid #dc3545;
+    color: #dc3545;
+    background-color: transparent;
+}
+
+/*collapse arrow button */
+.arrow-btn {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 1.2rem;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+    .arrow-btn.rotate {
+        transform: rotate(180deg);
+    }
+
+/* textarea auto resize */
+.auto-grow {
+    resize: none;
+    overflow-y: hidden;
+    min-height: 40px;
+}
+
+/*center input fields inside manage tables */
+.manage-table .edit-cell form {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/*stack save and remove buttons vertically */
+.manage-table .action-stack .btn {
+    width: 100px;
+    text-align: center;
+    padding: 4px 0;
+}
+
+.manage-table .action-stack {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+}
+
+/*input field and dropdown width alignment */
+.manage-table input.form-control-sm, .manage-table select.form-select-sm {
+    text-align: center;
+    width: 160px;
+}
+
+
+
