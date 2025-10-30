@@ -75,8 +75,7 @@
               "RelativeToolTip": "..\\TaskTracker.Web\\Program.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAABBAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-30T16:36:46.007Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-30T16:36:46.007Z"
             },
             {
               "$type": "Document",
@@ -101,8 +100,7 @@
               "RelativeToolTip": "Services\\InMemoryTaskRepository.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAABJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-30T16:36:18.982Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-30T16:36:18.982Z"
             },
             {
               "$type": "Document",
@@ -114,8 +112,7 @@
               "RelativeToolTip": "Models\\TaskItem.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-30T16:36:00.902Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-30T16:36:00.902Z"
             },
             {
               "$type": "Document",
@@ -127,8 +124,7 @@
               "RelativeToolTip": "Controllers\\TaskItemsController.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAA2AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-30T16:35:45.042Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-30T16:35:45.042Z"
             },
             {
               "$type": "Document",
@@ -140,8 +136,7 @@
               "RelativeToolTip": "Program.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAABBAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-30T16:34:49.515Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-30T16:34:49.515Z"
             },
             {
               "$type": "Document",
@@ -153,8 +148,7 @@
               "RelativeToolTip": "..\\TaskTracker.Web\\Pages\\Index.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-10-30T16:34:45.741Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-30T16:34:45.741Z"
             },
             {
               "$type": "Document",
@@ -166,8 +160,7 @@
               "RelativeToolTip": "..\\TaskTracker.Web\\Pages\\Index.cshtml.cs",
               "ViewState": "AgIAAOwAAAAAAAAAAAAgwPoAAABPAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-30T16:34:43.258Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-30T16:34:43.258Z"
             },
             {
               "$type": "Document",
@@ -179,8 +172,7 @@
               "RelativeToolTip": "Properties\\launchSettings.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAfAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-10-28T16:40:35.568Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-28T16:40:35.568Z"
             }
           ]
         }
